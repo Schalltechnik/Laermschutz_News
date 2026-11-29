@@ -1,5 +1,5 @@
 {
-  "generated": "28. November 2026, 12:11 UTC",
+  "generated": "29. November 2026, 12:25 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
@@ -12,19 +12,13 @@
       "label": "Österreich",
       "icon": "🇦🇹",
       "color": "#c8102e",
-      "summary": "In Mühlbach beginnen im Dezember die Vermessungsarbeiten für eine geplante Lärmschutzwand, die den Lärmschutz für die Anrainer verbessern soll. In Wien wird wegen nächtlichen Motorenlärms durch Autoposer gefordert, das Nachtfahrverbot rasch umzusetzen.",
+      "summary": "Im Ort Mühlbach beginnen im Dezember die Vermessungsarbeiten für die geplante Lärmschutzwand. Sie sind der vorbereitende Schritt für die spätere Umsetzung dieses Lärmschutzprojekts.",
       "items": [
         {
           "title": "Mühlbach: Vermessungsarbeiten für Lärmschutzwand im Dezember - austria.com",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0JsbE5KWmRhNHVVaWZXZzViaGQ0d0M5ZE5yb2ptOGdtLVcwUVA0SzQtU2lER3JuZllOMjluUGFMbjNlcXFMOFEyTEZ3aGNoMzJBQXloUFd3aVFTRkVRVWpPMGRRUGpNMlVwWTZrSmtxRmdjTV9Yb01IRC1pcUstNE1GSk43S0ZSWXp3cWh6S0txdXFoRjVSTzE2NWFFUGZud1prLXlVOA?oc=5",
           "source": "austria.com",
           "date": "26. Nov 2026"
-        },
-        {
-          "title": "Nächtlicher Motorenlärm – Autoposer in Wien: \"Nachtfahrverbot rasch umsetzen\" - Heute",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUlBWU0k3cm9xa1FjU1BkbVg4VElkNHNOZDVhcFkwdlQ1SnVuQ3dZdUdzbHh6T1huZkV2SEtOcmVwVWxqSzVYbmMzb1RsamFfc3VGYkxWRnpKMERPR0E0d19BNFk3OUc3X2xteVFuYmZuZFRhWHdlQWxVV1FoZ1dmb1NScGx4dGg2?oc=5",
-          "source": "Heute",
-          "date": "25. Nov 2026"
         }
       ]
     },
@@ -32,7 +26,7 @@
       "label": "DACH",
       "icon": "🏔️",
       "color": "#5a5a5a",
-      "summary": "Aktuelle Meldungen aus Deutschland zeigen die gesundheitlichen Folgen von Verkehrslärm (MDR) sowie eine Bürgerbeteiligung der Deutschen Bahn zur Gestaltung und Akzeptanz fünf Meter hoher Lärmschutzwände (Volksstimme). Zudem wird ein Video kritisiert, das einen überholten Studienstand zu Infraschall wiedergibt (Augsburger Allgemeine); Meldungen aus der Schweiz oder Neuigkeiten und Veranstaltungen der DEGA liegen derzeit nicht vor.",
+      "summary": "Verkehrslärm wird in der aktuellen Berichterstattung als Gesundheitsrisiko thematisiert (MDR), da er zu Stress, Schlafstörungen und Herz-Kreislauf-Erkrankungen beitragen kann. In Norddeutschland sorgen zudem die Bauarbeiten der Deutschen Bahn auf der Strecke Hamburg–Hannover mit Schienenersatzverkehr für zusätzliche Lärmbelastung bei Anwohnenden (Hamburger Abendblatt); Meldungen aus der Schweiz oder der DEGA liegen derzeit nicht vor.",
       "items": [
         {
           "title": "Wie der Verkehr uns krank machen kann - MDR.de",
@@ -41,16 +35,10 @@
           "date": "24. Nov 2026"
         },
         {
-          "title": "Deutsche Bahn fragt Bürger: Fünf Meter hohe Lärmschutzwände - ist das schön? - Volksstimme",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdzl3TDh4cmVTTU1FRkprQ2M4TVYzUnd5V1JRQktBLVZXdTN1d3piZHA1Z0ZFVkNGckdVRFJTN1RyY24yQVZvNUx4U1Y3bFQ3b0gzN3FKVFlLbld2Uy1wd0VVM3RRNXY5V0pfeXFYWnhKVVpGZGZjRzNBRFQzS0psa2hjd2phOVRiRVVRbEJjX0dodTVkemlyQm05ZTNkY1k?oc=5",
-          "source": "Volksstimme",
-          "date": "26. Nov 2026"
-        },
-        {
-          "title": "Video gibt überholten Stand einer Studie zu Infraschall wieder - Augsburger Allgemeine",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQczFKTm00T3lsT2lhTUJnM29weTcyNkUxYVJQSEp6UEdUSXlHUUo2WnZITkhUQTJuWkhGWHprNmlXb1pOZkRLNTUybXBNanVKMnNiS2FPLWpFM1Q3NFNZbjA1Q2h2WkpaTUtpTGN1UmZDaXFSX3NPNmIzajhTX1BQanprLUlaSHktY1drSG5TVURybUUzU042RlhiZFRxd0RKZ2dLaWhmTFBfYlRsN1NMcUc1UlhpY0tIOU5iN1pYZDFXTzBMUjAtNjJoVHpHV1hQRHk4dUVkUF9ZRVY0UmtqTTg2bFZDTnB2?oc=5",
-          "source": "Augsburger Allgemeine",
-          "date": "22. Nov 2026"
+          "title": "Deutsche Bahn baut auf der Strecke Hamburg–Hannover: Busse statt Bahnen und Lärm - Hamburger Abendblatt",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbHdxWjNlMUpYTDFuVTIyZHFEOWJkUm53Y2VjZGV5aGplVDZQblFhOEZ0RnRGS2FFcDg1WmVRaVJwQmdrN09jbnhYTjN4bDhHU3I5LWt3UFdkQm1LM2lNRVc1ZkQwbEcyTDQzRjA2VzBWWTh2V2dYWnA0NjJYbmVlODhrcTBZbHRNcmVSdFdheTlhV2tneHpNNlFheVM4d1FqallEbkFNdWRzdzZOSDlCdGZDb3o5UDlpSVpFU2JVSnJObVkzMGJndG9rTjk0WEU?oc=5",
+          "source": "Hamburger Abendblatt",
+          "date": "25. Nov 2026"
         }
       ]
     },
@@ -58,25 +46,19 @@
       "label": "Europa",
       "icon": "🇪🇺",
       "color": "#003399",
-      "summary": "The EU has recognized noise pollution as a health risk, yet it is falling far short of its own transport noise reduction target. The second headline, about EU law growing since 2010, is not relevant to noise control policy.",
+      "summary": "No relevant news found.",
       "items": [
         {
-          "title": "EU Recognizes Noise Pollution as Health Risk - Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ3NrTzQzb1FFYkd1cnR5UkZ6TDVEUWo4S21STXd1Vm1PQzdqZ05ZVHVQWlhTYTJCam5zZGRjeGx4TTMzNThYWGMwM09GQlYzdDhzbWFjRlBaUjBTNjNTQWhoQWJhNTdpLWJLNG5EYlh5V3FzcTN4bHVmNnAtVk55R19YV2pkVVU?oc=5",
-          "source": "Wisevoter",
-          "date": "27. Nov 2026"
-        },
-        {
-          "title": "New EU Bureaucracy Index: EU law has more than doubled since 2010 - idw - Informationsdienst Wissenschaft",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xSUZpa3drY2NzUWh2WHExWUE2Nk5BbENXTTJQXzBDTjUxSnRaOWJIazRXekR2eFp0ai01QkVBVTh5T1A0X21mRnRvcw?oc=5",
-          "source": "idw - Informationsdienst Wissenschaft",
+          "title": "EU legislation reaches 90,800 pages as sanctions drive its expansion - CEO Magazyn",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nbzgtQTJTY2ZPLTdyNVVmYnBvNDdWRlF1NVktajdwRkxrRWJNRzFlSDluV2tMN2RNbFR3WmFsM01OeC1MVWlJRUMzV09JSU8ydlJfY1FtbTRZZDBUNHBHNXVvdkpwT0loOEZDajdaT2tZMFAxR3c?oc=5",
+          "source": "CEO Magazyn",
           "date": "24. Nov 2026"
         },
         {
-          "title": "EU falls far short of its own transport noise target - Brussels Signal",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOam82SlZWUkRqR1NsWjdHRkhJSTJjSGxPQlEzTGxwclZlSlVCd0NPTVFmT0EzdjA0bkVXNXZwQVNCRlV0VENYUFhsdW5oWDUzVWwwNGtvQzg1WlAydk1SbXV3NVpjS2pFVVcwRXczT0pJNjZhVFR1ZFVsUFhmdDhVNERLbkstc1d4enAwZDBLeXM?oc=5",
-          "source": "Brussels Signal",
-          "date": "27. Nov 2026"
+          "title": "Hidden in plain sight: Inside Slough, the quiet town powering Europe’s AI boom - Anadolu Ajansı",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOEJiY29pRUJkNVVEVkRxWlo4bkd6ekhvTWNnS21iRWJNdktWSm1fU25DSXlUV184ME0yaHQtTnJzWVVRbVh0cVhtc2dES3dlN29lUlF0VEIwbERfR1FqZnVDX3hITlRvM2k3azNfRld6cFh6Q0RmUFRFdHhLQ1NjekIyZkpFVDROTVg0ZldBUXI5VkRkcFdlbnh0N3Z3bDB0TWM2YzFFY0hqcEhFM0E0TnBBdDdsZW9CWmc?oc=5",
+          "source": "Anadolu Ajansı",
+          "date": "25. Nov 2026"
         }
       ]
     },
@@ -84,25 +66,19 @@
       "label": "Wissenschaft",
       "icon": "🔬",
       "color": "#1a6b3c",
-      "summary": "Rolls-Royce and IIT Kanpur have launched a six-month research project focused on aircraft noise, with reports specifying that the work aims to advance noise reduction in aircraft cabins. Separately, a piece on the health impacts of noise pollution highlights the broader public health relevance of acoustic research and noise mitigation.",
+      "summary": "Recent coverage highlights growing concern over the health impacts of noise pollution on humans, as discussed by agendaNi. RiffReporter also reports on how anthropogenic noise is altering wildlife behavior and ecosystems in the Anthropocene.",
       "items": [
-        {
-          "title": "Rolls-Royce, IIT Kanpur launch 6-month aircraft noise research project - Manufacturing Today India",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQW5tN19ycHJRWkxIQ1JEMXdCU20xbVNDa0hVckhrRzd6T202aXZfVjJ6ajRvdm5BWHh3YmxMYW5hLTNSNHRId18yYVUtS0dva1dteXZUdHpDNzRQTVM4bWN6ZjFQVzdiWDJTT2wtTWZrQi1IUkdnZ1VhUnUyMDhfX0VIRFZiZFJXRGNxUFlXdE5QMm1aRXlaVjBiNlEyOXN6c19QeW1UdzBhZ1FGTVE?oc=5",
-          "source": "Manufacturing Today India",
-          "date": "26. Nov 2026"
-        },
-        {
-          "title": "IIT-K, Rolls-Royce launch project to advance aircraft cabin noise reduction - The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOa2dtOENkakszTURDS1prNEVlRTU1cmZCa1E4d0g0MnFUT0FNdnB6UnhrVjlNb0VZcTdmLXVndXJxeXhqdktraFJ3WTMxVG40VkNXcEw0Vjg3YmJjUW5VREpRVHpGR0FYM0FDM04zZEpiZDJXMlNpZ1JnLTYySkxTdlk4Q0V5WVhUVGV4dDk5ekUxYl9nQ29LSGZGUU5SYjNUNm1XYzR0T01wc25Vb2FYZ3hSdzFIZkpmY3VTdXZsYTNRYUZMMDl6T0dDLS1takN5RlpmUmpYam4taWdHNHo5SDFB0gHnAUFVX3lxTE1fbzZZR091VDNDVTREZ2hZM3FuZ212M1ppQWN3d0FPaFNFdlZUV1BCMFNqVS1PQW55eHE5RDI5UkRuZVVzQzFQZkdnRVRrMFNueFI1RWdaODZzVHhpWTdGQjZtTFV5YldaZkdERS1BaE9uN1lGd2tNNDd6eGJ4di16cmpKUm9YMGpPd0Q5TGpMQmQwa0lXOFF0eEV6NnI4N1dPSWlXUVNGeHM4V0JESER2c1BWSFJXdXc5Q0lJN0pUR3puelB4MURuY2lJMDI3RnladVFjalYzQnVtNUVra01wU1hMcHJlVQ?oc=5",
-          "source": "The Times of India",
-          "date": "25. Nov 2026"
-        },
         {
           "title": "Noise pollution’s health impacts - agendaNi",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oNXAtM0VEdEtqR2F0bVdYWVZmSWhGNzhEVTM2UmNEa3RpaHlpaTFkMHpscXB2QmYxTWlVbkZOTkhLWF9rMFdaU1oxcm50MkRzOWJDLUdQMUFFLVNjZTg5YU9IZEJkOEFY?oc=5",
           "source": "agendaNi",
           "date": "26. Nov 2026"
+        },
+        {
+          "title": "Wie Lärm die Tierwelt im Anthropozän verändert - RiffReporter",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaC1ZRWJJSDdRdmgtTUliTGdxczI0ZzM3ZjA2TWN4dmo0cHZSSFdWY3JvWEloZDdTSmNGMHl3ZGFTanN4QW5hUlRiUk1NazhOWDRUajJzSTI3cTYzMXF0dTYzbHpLOHdLV0tsaFNFeExGUFNsMTI2eFJJWVVFNm84RFZ3?oc=5",
+          "source": "RiffReporter",
+          "date": "23. Nov 2026"
         }
       ]
     },
@@ -110,19 +86,13 @@
       "label": "Bauakustik",
       "icon": "🏗️",
       "color": "#7b4f12",
-      "summary": "Der Gebäudetyp E, der durch vereinfachte Standards günstigeres Bauen ermöglichen soll, ist auch für den Schallschutz im Hochbau relevant, da dabei Abweichungen von den anerkannten Regeln der Technik, etwa bei DIN 4109, diskutiert werden. Zudem wird bei der Weststrecke Linz–Wels ein Holzbeton-Schallschutz eingesetzt, der als Lärmschutzlösung im Verkehrsbereich Österreichs von Interesse für die Bauakustik ist.",
+      "summary": "Der Beitrag von inFranken.de beleuchtet den geplanten „Gebäudetyp E\", der durch den Verzicht auf bestimmte, über die anerkannten Regeln der Technik hinausgehende Standards günstigeres und einfacheres Bauen ermöglichen soll. Für die Bauakustik ist das relevant, weil dabei auch die Frage im Raum steht, ob und wie weit Schallschutzanforderungen jenseits des Mindestschallschutzes nach DIN 4109 vereinbart oder abgesenkt werden dürfen, was Planer und Bauherren hinsichtlich Haftung und Wohnkomfort beachten sollten.",
       "items": [
         {
           "title": "Günstige Häuser mit \"einfacherem\" Gebäudetyp E? Das sagt ein Immobilien-Experte - inFranken.de",
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLWdQaFRUMk4xaDU4bDBwbW1iY2o5RnE2TUsyZG5NU1FKSExMcXpETEFaZFVhS3F6RlQzQng3SU1oYnUxd3pzZE9sZWJjczRMRnJHNHgzSXUxdjVCUmhpQnUxallNdE5lSjFYbTFBM1h5U2t2azNZdkZndS1vcnVLX2JKamE5ZmZmMEV1a3Vhb0NtNDFHQVVlVWdfbWJ6RWpVR1BfMWFaSDJ0UmlNU1dEMVE4dTlVdWpJbUxsaUI5UU9sVGxtQ0cwcS1ob0pZV2JrV1BN?oc=5",
           "source": "inFranken.de",
           "date": "26. Nov 2026"
-        },
-        {
-          "title": "Holzbeton-Schallschutz für die Weststrecke Linz–Wels - a3BAU",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VTEZld2J4WFo1UW5LWVJhMERvRnZzT1NNaWtyemVfV1VFdThnVGswZW83SXJVeXc5aFh3YmJ5ME1rMUdJUExDUWdCY1hId3o4cHNaQ1BZWDlITnJuTlFfbGFTSXBKQ2RxQi1kUF8tQ3luekNlVENBSS1n?oc=5",
-          "source": "a3BAU",
-          "date": "24. Nov 2026"
         }
       ]
     },
