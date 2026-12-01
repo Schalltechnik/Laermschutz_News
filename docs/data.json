@@ -1,11 +1,11 @@
 {
-  "generated": "30. November 2026, 14:16 UTC",
+  "generated": "01. December 2026, 21:51 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
       "icon": "🏞️",
       "color": "#1a5c38",
-      "summary": "Auf der B76 ist es in der Nacht zu einem Verkehrsunfall gekommen, bei dem ein Auto gegen eine Lärmschutzwand krachte. Der Vorfall zeigt, dass Lärmschutzwände an der Straße auch als Aufprallhindernis wirken, über Schäden oder Verletzte nennt der Titel jedoch keine Details.",
+      "summary": "Auf der B76 ist es in der Nacht zu einem Unfall gekommen, bei dem ein Auto gegen eine Lärmschutzwand prallte. Der Vorfall zeigt, dass Lärmschutzwände an Straßen auch bei Verkehrsunfällen beschädigt werden können, Angaben zu Schäden oder Verletzten nennt der Titel jedoch nicht.",
       "items": [
         {
           "title": "Nächtlicher Crash auf der B76: Auto krachte gegen Lärmschutzwand - 5 Minuten",
@@ -19,23 +19,11 @@
       "label": "Österreich",
       "icon": "🇦🇹",
       "color": "#c8102e",
-      "summary": "Im Dezember starten in Mühlbach die Vermessungsarbeiten für eine geplante Lärmschutzwand, und auf der B76 kam es zu einem nächtlichen Unfall, bei dem ein Auto gegen eine bestehende Lärmschutzwand prallte. Zudem wird in Wien angesichts nächtlichen Motorenlärms durch Autoposer gefordert, ein Nachtfahrverbot rasch umzusetzen.",
+      "summary": "Die SPÖ fordert, die Wiener Innenstadt nachts für den Verkehr zu sperren, um Anrainer vor dem Lärm von Autoposern zu schützen. Damit reagiert sie auf anhaltende Beschwerden über die nächtliche Lärmbelastung in der City.",
       "items": [
         {
-          "title": "Mühlbach: Vermessungsarbeiten für Lärmschutzwand im Dezember - austria.com",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0JsbE5KWmRhNHVVaWZXZzViaGQ0d0M5ZE5yb2ptOGdtLVcwUVA0SzQtU2lER3JuZllOMjluUGFMbjNlcXFMOFEyTEZ3aGNoMzJBQXloUFd3aVFTRkVRVWpPMGRRUGpNMlVwWTZrSmtxRmdjTV9Yb01IRC1pcUstNE1GSk43S0ZSWXp3cWh6S0txdXFoRjVSTzE2NWFFUGZud1prLXlVOA?oc=5",
-          "source": "austria.com",
-          "date": "26. Nov 2026"
-        },
-        {
-          "title": "Nächtlicher Crash auf der B76: Auto krachte gegen Lärmschutzwand - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRWVXTGxQQ2VHQVRkemNydms2Z25tNF9GVVlFSTJxRTJUeHhwQzYxZ0cwTFRKN1lCV1ZhWGpVRUx0NUw2YU5VRDhhNkRGOGpNRzF1WS1XdnRmR1UzbGtIeWdOWTk0V2xwZzA3XzV6Qk5DYVdYQzFIVE43ek5VRmpxZkFGNDlkVmc4elB5OWg5VWVIMUVnZ3pkWWxIZXpKRnVvSkNxbFhZZXo?oc=5",
-          "source": "5 Minuten",
-          "date": "29. Nov 2026"
-        },
-        {
-          "title": "Nächtlicher Motorenlärm – Autoposer in Wien: \"Nachtfahrverbot rasch umsetzen\" - Heute",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUlBWU0k3cm9xa1FjU1BkbVg4VElkNHNOZDVhcFkwdlQ1SnVuQ3dZdUdzbHh6T1huZkV2SEtOcmVwVWxqSzVYbmMzb1RsamFfc3VGYkxWRnpKMERPR0E0d19BNFk3OUc3X2xteVFuYmZuZFRhWHdlQWxVV1FoZ1dmb1NScGx4dGg2?oc=5",
+          "title": "Anrainer leiden unter Lärm – Autoposer: SPÖ will Wiener City in der Nacht sperren - Heute",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONWo1QnZEMzhQYUFmTDRtSlExY0hvbkJSSzlKOHU4blVhaDNfT0hKSFF4eDUwSnhRZVBXRGpnR2JFZjNwWDZlU25neXNreWFSUWdqa29CN1Rmc09xNmFXbWZiVm85QVlmX0JSX3U4SnEwZDJGa1dZdGR5OTVsNk5MQ2JjVDF3RnZYcVZ3dE93?oc=5",
           "source": "Heute",
           "date": "25. Nov 2026"
         }
@@ -45,20 +33,8 @@
       "label": "DACH",
       "icon": "🏔️",
       "color": "#5a5a5a",
-      "summary": "Der MDR berichtet über die gesundheitlichen Folgen von Verkehrslärm in Deutschland, und eine neue Studie zeigt, dass Schiffslärm Schweinswale Energie bei der Nahrungssuche kostet, was den Einfluss von Unterwasserlärm auf die Meeresfauna unterstreicht. In der Schweiz wurden Einschränkungen für lautes Feuerwwerk beschlossen, um die Lärmbelastung zu verringern; Meldungen der DEGA liegen derzeit nicht vor.",
+      "summary": "Die Schweiz hat sich laut imTicker für Einschränkungen bei lautem Feuerwerk ausgesprochen, was ein Signal für einen verbesserten Schutz vor Lärmbelastung durch Knallkörper ist. Meldungen aus Deutschland oder Österreich sowie Neuigkeiten und Veranstaltungen der DEGA liegen in dieser Auswahl nicht vor.",
       "items": [
-        {
-          "title": "Wie der Verkehr uns krank machen kann - MDR.de",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM3F5SXJoaUZBbXRxdVVtVDIwLU1mbUt0SGRqMnRqck5TTWljNjJGZ0tPemh0OTl1ZzdGQ2VaQWtPT3pJQk95UDdyRFpvV3kzUm1DVzdfQlhJOUgyUThmUEFtam5mLVlsczJDaWZGMURrekt0dGMzT1JrWVM5OUlaaXhnZmNBc3pyeHBZTkZpRFRwejU4dDdxZjFLdE1BOFhlLUc3QVJOZ3owSHA1SXpGekVVWk1LcGtkWG16Zk5SNA?oc=5",
-          "source": "MDR.de",
-          "date": "24. Nov 2026"
-        },
-        {
-          "title": "Schiffslärm kostet Schweinswale wertvolle Energie – neue Studie zeigt Folgen für die Nahrungssuche - whales.org",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95bDFER2FJZ2hwSk1HcmYyd1pSNFRudEJRMnVpUVJsbGxRS1hIaXRhS01vV2lMTW0tS0Facmx3QnlHSm8waExKS3R4ck9mYUZEeklfS3dwZ2NTM3VFd3F0WjJVV0IwOV90eEJ1X05ublNGNjh1WEF3dVdmVlA3TFk?oc=5",
-          "source": "whales.org",
-          "date": "30. Nov 2026"
-        },
         {
           "title": "Schweiz sagt Ja zu Einschränkungen bei lautem Feuerwerk - imTicker",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmlnM2VKWjFnY2tUaTIwZGZlM0wtTEhKTDc1ck15Nmx3YjFvTTlBOEMydC1XUUg1SWYtZ3RvLVdDMmVJUVotUVFNVjZCdUl1YUp5VmN6MTlITGJyM3ZqYWlkcVBITTRhVEllbEFaRnVzcFRDbWVTUmY5T1Q1VjBHdU1vWQ?oc=5",
@@ -71,32 +47,39 @@
       "label": "Europa",
       "icon": "🇪🇺",
       "color": "#003399",
-      "summary": "Keine aktuellen Meldungen gefunden.",
-      "items": []
+      "summary": "The EU is falling far short of its own target for reducing transport noise, according to Brussels Signal, which points to a significant gap between the bloc's policy ambitions and real-world progress on noise pollution. The other headlines, about noise-cancelling headphones and a Xiaomi audio product, concern consumer electronics and have no bearing on European noise control policy.",
+      "items": [
+        {
+          "title": "EU falls far short of its own transport noise target - Brussels Signal",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOam82SlZWUkRqR1NsWjdHRkhJSTJjSGxPQlEzTGxwclZlSlVCd0NPTVFmT0EzdjA0bkVXNXZwQVNCRlV0VENYUFhsdW5oWDUzVWwwNGtvQzg1WlAydk1SbXV3NVpjS2pFVVcwRXczT0pJNjZhVFR1ZFVsUFhmdDhVNERLbkstc1d4enAwZDBLeXM?oc=5",
+          "source": "Brussels Signal",
+          "date": "27. Nov 2026"
+        },
+        {
+          "title": "The best noise cancelling headphones for all budgets, based on our extensive testing - TechRadar",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcnBBNVQ3X3BrTW5PRUtOMHhEZWhoaU42NXROaGdIZzNtU2tmVWNLYTRKdjd5eW5nNllXN0FpYkdiU1Q0ZDYwa0RlakZGMVMyUmg4STFRQUFtMUo1QmVReUFVUzAwTUVod2FTdzYyb3l3SFJ2bHYwUTN6UXZSTUZxR0psSmh3Zw?oc=5",
+          "source": "TechRadar",
+          "date": "27. Nov 2026"
+        },
+        {
+          "title": "Xiaomi Sound INF Listed in Europe With 150W Audio and IP68 - thedigitalbriefnews.com",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BdnFBcWJocWhpZzh3ZjhLNThkZTR2T3RIZ2RTbkxGSm1fVmk5aWFlS1dlaUZRTmJkanB5MXdjNWJkRUlLZXVSQVBFNDVKMTB1MFJYMW1zNmdIWmlwU3Z3NnVwLW0yOExHRGN5YmZtU0FoZm1URzlYUUdSd0d3THc?oc=5",
+          "source": "thedigitalbriefnews.com",
+          "date": "1. Dec 2026"
+        }
+      ]
     },
     "science": {
       "label": "Wissenschaft",
       "icon": "🔬",
       "color": "#1a6b3c",
-      "summary": "Recent coverage highlights the health impacts of noise pollution on humans, as discussed by agendaNi. RiffReporter also examines how noise is changing wildlife behavior and ecosystems in the Anthropocene.",
+      "summary": "Noise pollution's health impacts are the focus of an agendaNi report, which highlights acoustic exposure as a public health concern. The headline offers no further detail, so specific findings, such as affected conditions or recommended noise limits, are not available.",
       "items": [
-        {
-          "title": "Safety Barrier Manufacturers Ranked: Hoarding, Fencing and Railing Capability - The Courier-Journal",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTFBKSTFvSWtaWmVnNXd5TG9rY0JydVdLRVZad2tqa2dsSGNFTlRRTU5UUklUOWcxQzFrVE4zekRMZllhVEk2V1hpWEpFbDZ4b2RLTnpUUWVMMlFvY0oyQU8tSGpzVG8xZUhrejRIMkxBdGppeS1lb3MtOTFCTVh6bHBqS3dkTDEwclo2b1pJOXJKZUItOEJob2FMeDAyYXVHbDhnNXJxUkdpdGhMOHY2eTJsSUhudFpuYWlWT2lQbjc0U2M1MU1HcW9UTXN3T0tC?oc=5",
-          "source": "The Courier-Journal",
-          "date": "30. Nov 2026"
-        },
         {
           "title": "Noise pollution’s health impacts - agendaNi",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oNXAtM0VEdEtqR2F0bVdYWVZmSWhGNzhEVTM2UmNEa3RpaHlpaTFkMHpscXB2QmYxTWlVbkZOTkhLWF9rMFdaU1oxcm50MkRzOWJDLUdQMUFFLVNjZTg5YU9IZEJkOEFY?oc=5",
           "source": "agendaNi",
           "date": "26. Nov 2026"
-        },
-        {
-          "title": "Wie Lärm die Tierwelt im Anthropozän verändert - RiffReporter",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaC1ZRWJJSDdRdmgtTUliTGdxczI0ZzM3ZjA2TWN4dmo0cHZSSFdWY3JvWEloZDdTSmNGMHl3ZGFTanN4QW5hUlRiUk1NazhOWDRUajJzSTI3cTYzMXF0dTYzbHpLOHdLV0tsaFNFeExGUFNsMTI2eFJJWVVFNm84RFZ3?oc=5",
-          "source": "RiffReporter",
-          "date": "23. Nov 2026"
         }
       ]
     },
@@ -104,21 +87,8 @@
       "label": "Bauakustik",
       "icon": "🏗️",
       "color": "#7b4f12",
-      "summary": "Zum Gebäudetyp E wird diskutiert, ob vereinfachte Standards, etwa bei Ausstattung und Anforderungen, günstigeres Bauen ermöglichen, was auch Fragen zum Schallschutz im Hochbau berührt, da die anerkannten Regeln der Technik und die Schallschutzanforderungen dabei im Spannungsfeld stehen. Zudem wird für die Weststrecke Linz–Wels ein Holzbeton-Schallschutz eingesetzt, der als Lärmschutzlösung an der Bahnstrecke in Österreich Relevanz für den Verkehrslärmschutz hat.",
-      "items": [
-        {
-          "title": "Günstige Häuser mit \"einfacherem\" Gebäudetyp E? Das sagt ein Immobilien-Experte - inFranken.de",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLWdQaFRUMk4xaDU4bDBwbW1iY2o5RnE2TUsyZG5NU1FKSExMcXpETEFaZFVhS3F6RlQzQng3SU1oYnUxd3pzZE9sZWJjczRMRnJHNHgzSXUxdjVCUmhpQnUxallNdE5lSjFYbTFBM1h5U2t2azNZdkZndS1vcnVLX2JKamE5ZmZmMEV1a3Vhb0NtNDFHQVVlVWdfbWJ6RWpVR1BfMWFaSDJ0UmlNU1dEMVE4dTlVdWpJbUxsaUI5UU9sVGxtQ0cwcS1ob0pZV2JrV1BN?oc=5",
-          "source": "inFranken.de",
-          "date": "26. Nov 2026"
-        },
-        {
-          "title": "Holzbeton-Schallschutz für die Weststrecke Linz–Wels - a3BAU",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VTEZld2J4WFo1UW5LWVJhMERvRnZzT1NNaWtyemVfV1VFdThnVGswZW83SXJVeXc5aFh3YmJ5ME1rMUdJUExDUWdCY1hId3o4cHNaQ1BZWDlITnJuTlFfbGFTSXBKQ2RxQi1kUF8tQ3luekNlVENBSS1n?oc=5",
-          "source": "a3BAU",
-          "date": "24. Nov 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen gefunden.",
+      "items": []
     },
     "oal": {
       "label": "ÖAL",
