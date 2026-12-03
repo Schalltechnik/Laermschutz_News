@@ -1,11 +1,11 @@
 {
-  "generated": "01. December 2026, 21:51 UTC",
+  "generated": "03. December 2026, 02:57 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
       "icon": "🏞️",
       "color": "#1a5c38",
-      "summary": "Auf der B76 ist es in der Nacht zu einem Unfall gekommen, bei dem ein Auto gegen eine Lärmschutzwand prallte. Der Vorfall zeigt, dass Lärmschutzwände an Straßen auch bei Verkehrsunfällen beschädigt werden können, Angaben zu Schäden oder Verletzten nennt der Titel jedoch nicht.",
+      "summary": "Auf der B76 in der Steiermark ist in der Nacht ein Auto gegen eine Lärmschutzwand gekracht. Der Unfall zeigt, dass solche Lärmschutzeinrichtungen auch Verkehrsunfälle abfangen können, und die Wand dürfte nun auf Schäden geprüft und gegebenenfalls instand gesetzt werden müssen.",
       "items": [
         {
           "title": "Nächtlicher Crash auf der B76: Auto krachte gegen Lärmschutzwand - 5 Minuten",
@@ -19,13 +19,13 @@
       "label": "Österreich",
       "icon": "🇦🇹",
       "color": "#c8102e",
-      "summary": "Die SPÖ fordert, die Wiener Innenstadt nachts für den Verkehr zu sperren, um Anrainer vor dem Lärm von Autoposern zu schützen. Damit reagiert sie auf anhaltende Beschwerden über die nächtliche Lärmbelastung in der City.",
+      "summary": "Im Ort Mühlbach beginnen im Dezember die Vermessungsarbeiten für eine geplante Lärmschutzwand. Sie sind der vorbereitende Schritt für die spätere Umsetzung des Lärmschutzprojekts, weitere Details zu Umfang und Zeitplan liegen derzeit nicht vor.",
       "items": [
         {
-          "title": "Anrainer leiden unter Lärm – Autoposer: SPÖ will Wiener City in der Nacht sperren - Heute",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONWo1QnZEMzhQYUFmTDRtSlExY0hvbkJSSzlKOHU4blVhaDNfT0hKSFF4eDUwSnhRZVBXRGpnR2JFZjNwWDZlU25neXNreWFSUWdqa29CN1Rmc09xNmFXbWZiVm85QVlmX0JSX3U4SnEwZDJGa1dZdGR5OTVsNk5MQ2JjVDF3RnZYcVZ3dE93?oc=5",
-          "source": "Heute",
-          "date": "25. Nov 2026"
+          "title": "Mühlbach: Vermessungsarbeiten für Lärmschutzwand im Dezember - austria.com",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0JsbE5KWmRhNHVVaWZXZzViaGQ0d0M5ZE5yb2ptOGdtLVcwUVA0SzQtU2lER3JuZllOMjluUGFMbjNlcXFMOFEyTEZ3aGNoMzJBQXloUFd3aVFTRkVRVWpPMGRRUGpNMlVwWTZrSmtxRmdjTV9Yb01IRC1pcUstNE1GSk43S0ZSWXp3cWh6S0txdXFoRjVSTzE2NWFFUGZud1prLXlVOA?oc=5",
+          "source": "austria.com",
+          "date": "26. Nov 2026"
         }
       ]
     },
@@ -33,7 +33,7 @@
       "label": "DACH",
       "icon": "🏔️",
       "color": "#5a5a5a",
-      "summary": "Die Schweiz hat sich laut imTicker für Einschränkungen bei lautem Feuerwerk ausgesprochen, was ein Signal für einen verbesserten Schutz vor Lärmbelastung durch Knallkörper ist. Meldungen aus Deutschland oder Österreich sowie Neuigkeiten und Veranstaltungen der DEGA liegen in dieser Auswahl nicht vor.",
+      "summary": "Die Schweiz hat sich laut Meldung für Einschränkungen bei lautem Feuerwerk ausgesprochen, was einen relevanten Schritt für den Schutz vor Lärmbelastung durch Knallkörper darstellt. Meldungen aus Deutschland oder Neuigkeiten und Veranstaltungen der DEGA liegen in den vorliegenden Titeln nicht vor.",
       "items": [
         {
           "title": "Schweiz sagt Ja zu Einschränkungen bei lautem Feuerwerk - imTicker",
@@ -47,25 +47,19 @@
       "label": "Europa",
       "icon": "🇪🇺",
       "color": "#003399",
-      "summary": "The EU is falling far short of its own target for reducing transport noise, according to Brussels Signal, which points to a significant gap between the bloc's policy ambitions and real-world progress on noise pollution. The other headlines, about noise-cancelling headphones and a Xiaomi audio product, concern consumer electronics and have no bearing on European noise control policy.",
+      "summary": "The European Union is reported to be falling far short of its own target for reducing transport noise, which signals a gap between its noise control ambitions and actual progress. The other headline, about traffic noise affecting students in Malang, Indonesia, is outside the European context and therefore not relevant.",
       "items": [
+        {
+          "title": "The Hidden Toll of Malang’s Traffic Noise on Student Focus - JurnalPost",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTS1NWTRKNlpyaHp3NFdiUy1ReWRoTmJPbEhhRHdEU2xrNnJPeExWaU8tNWJjazliaURISFY0V3ZZS3hya3o4Si1mZklyUGJ4aGl5M2o3bmRIdlFlR1dsSEpoNDIyYjBBQ2tpdHVkTDczc0pZeEJWZGhBQnZ0M2dHT1VrR2RsNmdHYTNmbFJzUGdjaXQ3?oc=5",
+          "source": "JurnalPost",
+          "date": "2. Dec 2026"
+        },
         {
           "title": "EU falls far short of its own transport noise target - Brussels Signal",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOam82SlZWUkRqR1NsWjdHRkhJSTJjSGxPQlEzTGxwclZlSlVCd0NPTVFmT0EzdjA0bkVXNXZwQVNCRlV0VENYUFhsdW5oWDUzVWwwNGtvQzg1WlAydk1SbXV3NVpjS2pFVVcwRXczT0pJNjZhVFR1ZFVsUFhmdDhVNERLbkstc1d4enAwZDBLeXM?oc=5",
           "source": "Brussels Signal",
           "date": "27. Nov 2026"
-        },
-        {
-          "title": "The best noise cancelling headphones for all budgets, based on our extensive testing - TechRadar",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcnBBNVQ3X3BrTW5PRUtOMHhEZWhoaU42NXROaGdIZzNtU2tmVWNLYTRKdjd5eW5nNllXN0FpYkdiU1Q0ZDYwa0RlakZGMVMyUmg4STFRQUFtMUo1QmVReUFVUzAwTUVod2FTdzYyb3l3SFJ2bHYwUTN6UXZSTUZxR0psSmh3Zw?oc=5",
-          "source": "TechRadar",
-          "date": "27. Nov 2026"
-        },
-        {
-          "title": "Xiaomi Sound INF Listed in Europe With 150W Audio and IP68 - thedigitalbriefnews.com",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BdnFBcWJocWhpZzh3ZjhLNThkZTR2T3RIZ2RTbkxGSm1fVmk5aWFlS1dlaUZRTmJkanB5MXdjNWJkRUlLZXVSQVBFNDVKMTB1MFJYMW1zNmdIWmlwU3Z3NnVwLW0yOExHRGN5YmZtU0FoZm1URzlYUUdSd0d3THc?oc=5",
-          "source": "thedigitalbriefnews.com",
-          "date": "1. Dec 2026"
         }
       ]
     },
@@ -73,7 +67,7 @@
       "label": "Wissenschaft",
       "icon": "🔬",
       "color": "#1a6b3c",
-      "summary": "Noise pollution's health impacts are the focus of an agendaNi report, which highlights acoustic exposure as a public health concern. The headline offers no further detail, so specific findings, such as affected conditions or recommended noise limits, are not available.",
+      "summary": "Noise pollution is receiving attention for its adverse effects on human health, as highlighted by agendaNi's coverage of the topic. The headline suggests ongoing concern among acousticians and public health professionals about how environmental noise exposure contributes to health problems.",
       "items": [
         {
           "title": "Noise pollution’s health impacts - agendaNi",
@@ -95,7 +89,14 @@
       "icon": "🔔",
       "color": "#2a5a8a",
       "summary": "",
-      "items": []
+      "items": [
+        {
+          "title": "Weihnachtswünsche 2026",
+          "link": "https://www.oal.at/?view=article&amp;id=174:weihnachtswuensche-3&amp;catid=15:start",
+          "source": "oal.at",
+          "date": "27. Nov 2026"
+        }
+      ]
     }
   }
 }
