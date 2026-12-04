@@ -1,39 +1,25 @@
 {
-  "generated": "03. December 2026, 02:57 UTC",
+  "generated": "04. December 2026, 04:43 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
       "icon": "🏞️",
       "color": "#1a5c38",
-      "summary": "Auf der B76 in der Steiermark ist in der Nacht ein Auto gegen eine Lärmschutzwand gekracht. Der Unfall zeigt, dass solche Lärmschutzeinrichtungen auch Verkehrsunfälle abfangen können, und die Wand dürfte nun auf Schäden geprüft und gegebenenfalls instand gesetzt werden müssen.",
-      "items": [
-        {
-          "title": "Nächtlicher Crash auf der B76: Auto krachte gegen Lärmschutzwand - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRWVXTGxQQ2VHQVRkemNydms2Z25tNF9GVVlFSTJxRTJUeHhwQzYxZ0cwTFRKN1lCV1ZhWGpVRUx0NUw2YU5VRDhhNkRGOGpNRzF1WS1XdnRmR1UzbGtIeWdOWTk0V2xwZzA3XzV6Qk5DYVdYQzFIVE43ek5VRmpxZkFGNDlkVmc4elB5OWg5VWVIMUVnZ3pkWWxIZXpKRnVvSkNxbFhZZXo?oc=5",
-          "source": "5 Minuten",
-          "date": "29. Nov 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen gefunden.",
+      "items": []
     },
     "austria": {
       "label": "Österreich",
       "icon": "🇦🇹",
       "color": "#c8102e",
-      "summary": "Im Ort Mühlbach beginnen im Dezember die Vermessungsarbeiten für eine geplante Lärmschutzwand. Sie sind der vorbereitende Schritt für die spätere Umsetzung des Lärmschutzprojekts, weitere Details zu Umfang und Zeitplan liegen derzeit nicht vor.",
-      "items": [
-        {
-          "title": "Mühlbach: Vermessungsarbeiten für Lärmschutzwand im Dezember - austria.com",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb0JsbE5KWmRhNHVVaWZXZzViaGQ0d0M5ZE5yb2ptOGdtLVcwUVA0SzQtU2lER3JuZllOMjluUGFMbjNlcXFMOFEyTEZ3aGNoMzJBQXloUFd3aVFTRkVRVWpPMGRRUGpNMlVwWTZrSmtxRmdjTV9Yb01IRC1pcUstNE1GSk43S0ZSWXp3cWh6S0txdXFoRjVSTzE2NWFFUGZud1prLXlVOA?oc=5",
-          "source": "austria.com",
-          "date": "26. Nov 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen gefunden.",
+      "items": []
     },
     "dach": {
       "label": "DACH",
       "icon": "🏔️",
       "color": "#5a5a5a",
-      "summary": "Die Schweiz hat sich laut Meldung für Einschränkungen bei lautem Feuerwerk ausgesprochen, was einen relevanten Schritt für den Schutz vor Lärmbelastung durch Knallkörper darstellt. Meldungen aus Deutschland oder Neuigkeiten und Veranstaltungen der DEGA liegen in den vorliegenden Titeln nicht vor.",
+      "summary": "Die Schweiz hat sich laut der Meldung für Einschränkungen bei lautem Feuerwerk ausgesprochen, was einen Fortschritt im Schutz vor Lärmbelastung durch Knallkörper bedeutet. Entwicklungen aus Deutschland sowie Veranstaltungen oder Neuigkeiten der DEGA liegen in den vorliegenden Titeln nicht vor.",
       "items": [
         {
           "title": "Schweiz sagt Ja zu Einschränkungen bei lautem Feuerwerk - imTicker",
@@ -47,18 +33,24 @@
       "label": "Europa",
       "icon": "🇪🇺",
       "color": "#003399",
-      "summary": "The European Union is reported to be falling far short of its own target for reducing transport noise, which signals a gap between its noise control ambitions and actual progress. The other headline, about traffic noise affecting students in Malang, Indonesia, is outside the European context and therefore not relevant.",
+      "summary": "No relevant news found.",
       "items": [
         {
-          "title": "The Hidden Toll of Malang’s Traffic Noise on Student Focus - JurnalPost",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTS1NWTRKNlpyaHp3NFdiUy1ReWRoTmJPbEhhRHdEU2xrNnJPeExWaU8tNWJjazliaURISFY0V3ZZS3hya3o4Si1mZklyUGJ4aGl5M2o3bmRIdlFlR1dsSEpoNDIyYjBBQ2tpdHVkTDczc0pZeEJWZGhBQnZ0M2dHT1VrR2RsNmdHYTNmbFJzUGdjaXQ3?oc=5",
-          "source": "JurnalPost",
-          "date": "2. Dec 2026"
+          "title": "The Great Urban Silence - Futurist Speaker",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1l3YjJUTlVwMDRGVzRlWTk1S3ZRdlNndjQzS0pBVGRhUnFNM1RlN2NkaFY2b2YtUnc5LXZ6VTdhNXp3Yi03Q2JHTzFYeTU4WExRZ0ZkaTdmRXFTWWthalZ2UzVsMWtXMXg0SEEtdXBXanhwRVhoR0kzd0dleUx1eHRiMA?oc=5",
+          "source": "Futurist Speaker",
+          "date": "3. Dec 2026"
         },
         {
-          "title": "EU falls far short of its own transport noise target - Brussels Signal",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOam82SlZWUkRqR1NsWjdHRkhJSTJjSGxPQlEzTGxwclZlSlVCd0NPTVFmT0EzdjA0bkVXNXZwQVNCRlV0VENYUFhsdW5oWDUzVWwwNGtvQzg1WlAydk1SbXV3NVpjS2pFVVcwRXczT0pJNjZhVFR1ZFVsUFhmdDhVNERLbkstc1d4enAwZDBLeXM?oc=5",
-          "source": "Brussels Signal",
+          "title": "The quiet artist making noise across Europe: What Nico Paz and Lionel Messi have in common - Nogomania",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVENVWElVT3VIbll0UUgzbW1XaHV6VTFUVVFkZV9rRWRqVG84QmRKUzF0WE16ejh6UmljeHlnb2hNUXdsa3FZVnRJaDFNb1p2eERWOVBQSTluMk00V0JLS2U1aURMbGVDWUJxWlZLX2FHVWRpcjBkWnpXLTVwVjIzOU1iM1NJQ19QRWFWZmxmeVFJMWo0NDJ0TEdGdmNlRDkzcmo3cDJUWEM2WU9RVDRrLVNwV0FWMjk5Z2Jj?oc=5",
+          "source": "Nogomania",
+          "date": "3. Dec 2026"
+        },
+        {
+          "title": "The best noise cancelling headphones for all budgets, based on our extensive testing - TechRadar",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcnBBNVQ3X3BrTW5PRUtOMHhEZWhoaU42NXROaGdIZzNtU2tmVWNLYTRKdjd5eW5nNllXN0FpYkdiU1Q0ZDYwa0RlakZGMVMyUmg4STFRQUFtMUo1QmVReUFVUzAwTUVod2FTdzYyb3l3SFJ2bHYwUTN6UXZSTUZxR0psSmh3Zw?oc=5",
+          "source": "TechRadar",
           "date": "27. Nov 2026"
         }
       ]
@@ -67,15 +59,8 @@
       "label": "Wissenschaft",
       "icon": "🔬",
       "color": "#1a6b3c",
-      "summary": "Noise pollution is receiving attention for its adverse effects on human health, as highlighted by agendaNi's coverage of the topic. The headline suggests ongoing concern among acousticians and public health professionals about how environmental noise exposure contributes to health problems.",
-      "items": [
-        {
-          "title": "Noise pollution’s health impacts - agendaNi",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oNXAtM0VEdEtqR2F0bVdYWVZmSWhGNzhEVTM2UmNEa3RpaHlpaTFkMHpscXB2QmYxTWlVbkZOTkhLWF9rMFdaU1oxcm50MkRzOWJDLUdQMUFFLVNjZTg5YU9IZEJkOEFY?oc=5",
-          "source": "agendaNi",
-          "date": "26. Nov 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen gefunden.",
+      "items": []
     },
     "bauakustik": {
       "label": "Bauakustik",
@@ -89,14 +74,7 @@
       "icon": "🔔",
       "color": "#2a5a8a",
       "summary": "",
-      "items": [
-        {
-          "title": "Weihnachtswünsche 2026",
-          "link": "https://www.oal.at/?view=article&amp;id=174:weihnachtswuensche-3&amp;catid=15:start",
-          "source": "oal.at",
-          "date": "27. Nov 2026"
-        }
-      ]
+      "items": []
     }
   }
 }
