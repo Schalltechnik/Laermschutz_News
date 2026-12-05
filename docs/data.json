@@ -1,12 +1,19 @@
 {
-  "generated": "04. December 2026, 04:43 UTC",
+  "generated": "05. December 2026, 12:29 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
       "icon": "🏞️",
       "color": "#1a5c38",
-      "summary": "Keine aktuellen Meldungen gefunden.",
-      "items": []
+      "summary": "Die Forderung nach Lärmblitzern in der Steiermark, vor allem auf Landesstraßen, zeigt den wachsenden Druck, gegen übermäßigen Verkehrslärm durch laute Fahrzeuge und Motorräder vorzugehen. Solche Geräte könnten künftig helfen, besonders lärmbelastete Strecken besser zu überwachen und die Anrainer zu entlasten, wobei dafür noch rechtliche und politische Entscheidungen nötig wären.",
+      "items": [
+        {
+          "title": "Lärmblitzer auch für die Steiermark gefordert – vor allem auf Landesstraßen - MeinBezirk.at",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeFE2Vm51Uzg1VUhyclpwbnI1RDBhYVU3R3hralZuX1VWczVwSW42bGpvOGh5Vk9sTlpJTXpxMWhCTnVFRUFtTjRwa3pCTlFxakxhV2tMNk1wbWNBSVFWTFFZempLcmxRU1VscUtHMmJQeXBYTlBESlBpUmNQOGNGVnFGaGxtSTctM1BnNk10WURBd1FwNjRfQ1gwNW90aWpEeDdBSkpxWndCSW1jUFJmaWp3UVlhUTdhY2xyYjRSd1NMNEJneWtlSmM3Q1gtNHpkYzhPeC1LcTJ3T3l0dEFBR3pVR3VvTlR4?oc=5",
+          "source": "MeinBezirk.at",
+          "date": "5. Dec 2026"
+        }
+      ]
     },
     "austria": {
       "label": "Österreich",
@@ -19,13 +26,43 @@
       "label": "DACH",
       "icon": "🏔️",
       "color": "#5a5a5a",
-      "summary": "Die Schweiz hat sich laut der Meldung für Einschränkungen bei lautem Feuerwerk ausgesprochen, was einen Fortschritt im Schutz vor Lärmbelastung durch Knallkörper bedeutet. Entwicklungen aus Deutschland sowie Veranstaltungen oder Neuigkeiten der DEGA liegen in den vorliegenden Titeln nicht vor.",
+      "summary": "Aus der Schweiz gibt es mehrere Lärmthemen: In Zürich wird die Tempo-30-Politik überraschend geändert, was Tram und Bus Millionen kosten soll, während in Kriens (Kanton Luzern) die nur teilweise Umsetzung von Tempo 30 kritisiert wird. Außerdem hat die Schweiz Einschränkungen für lautes Feuerwerk befürwortet, und beim Fluglärm in Zürich steigen die Belastungszahlen (rund 56'000 Betroffene), wobei es laut NZZ auch positive Entwicklungen gibt. Meldungen aus Deutschland oder von der DEGA liegen nicht vor.",
       "items": [
+        {
+          "title": "Umfrage: Hörgeräte immer noch unbeliebt - Aerzteblatt.de",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTGdocTcwdF9DOWpzcjIxcEhpdUN0YzRQdjRBYlZ3NVNKdF9mWEhyWFVibTZJLTZ1a1BCTG8yZzJpeGFLekQ4cXF1ak1LOE9lSmt5c05UUUpKelhyX1NTNG11UmVUbkpIbnQ5SVFOM3d5czN4TVFXSGdaeHZjay0tYXNlbUNqV3g2dTQ1Z0lBNDBVWldUUlhTRkJ2aGdXa0F5NC16RS00cHhpTE1lNlJxYg?oc=5",
+          "source": "Aerzteblatt.de",
+          "date": "5. Dec 2026"
+        },
+        {
+          "title": "Zürich ändert plötzlich die Meinung zu Tempo 30 – das kostet Tram und Bus Millionen - Schweiz heute",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3lTdGoza1BVTmU5YTREeWREdEhSOXJxakV6YXE3VGNYN0ZkZ0cweGxNaXZFM21HY0hFQmFMX1k0Tmpxd2ZLOUlCZGNHXzNSN2h1MWdRejNacHk0Wmt0UGdNcjlJQmstcUphaEdUX1hXSl9JNV9qN2F0bjM0aUZ1NmpPYThSWGktYWtHcTE0Z1ROLVVDTkt3Mi1BY215b1RiakE?oc=5",
+          "source": "Schweiz heute",
+          "date": "5. Dec 2026"
+        },
+        {
+          "title": "Tempo 30 nur halb umgesetzt: Kritik am Kanton Luzern in Kriens - Luzerner Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMW1PX0xPVUZueWhwLVQ3WEZuWDNfUThNb29TTFBpaTJZTk16SWJXdE1SZDk2aWUwWFo1a3FRZnhBcUR5WDFHYXVkREdOV1ZOMTUyNFNFcTE1OGdfXzAyYkRGMUhPM3lHWlVwX3VjWU9YNmZweHBvX0wtdjRCWHFUMDVPcTNxeFVpVEMyc2wxbWpVTFcyWlZUdUl6ZVFSUXY3eDdQakJUTDI4LWR2TlpsU1ZFTjdGT1pOYVhmQ25GUDZMRnA5b1pUQW9oLUZtcUFMUXVzZW13?oc=5",
+          "source": "Luzerner Zeitung",
+          "date": "2. Dec 2026"
+        },
         {
           "title": "Schweiz sagt Ja zu Einschränkungen bei lautem Feuerwerk - imTicker",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmlnM2VKWjFnY2tUaTIwZGZlM0wtTEhKTDc1ck15Nmx3YjFvTTlBOEMydC1XUUg1SWYtZ3RvLVdDMmVJUVotUVFNVjZCdUl1YUp5VmN6MTlITGJyM3ZqYWlkcVBITTRhVEllbEFaRnVzcFRDbWVTUmY5T1Q1VjBHdU1vWQ?oc=5",
           "source": "imTicker",
           "date": "30. Nov 2026"
+        },
+        {
+          "title": "Fluglärm in Zürich: Zahlen steigen, aber es gibt positive Entwicklungen - NZZ",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPczhORDk3Nm5nTnVWeDNBcm5EbElfRFc0RG1uTERkTy1DQzlDQXZQazM3Vm5WaE4tbl9melU1MHVYeVpKZXBkd2ZUX1BUelJ1cmp3LU11eF9HajVQUFhZellBRkoxS05rU1pvZDZqNk1Cbk1CRlZSeE5qLW05b28tYkxSY3BpbFFFVG9URGxRV2I1QXNic0pqWmFLQjVrYXFibFFEMTV6Z3RyUQ?oc=5",
+          "source": "NZZ",
+          "date": "4. Dec 2026"
+        },
+        {
+          "title": "56’000 Zürcher:innen leiden unter Fluglärm - Tsüri",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVakQtQWxIOUZGSHZxYjhtcXVNUHF5azJlNDA3WndiZ0h6THlCdDlVYWZNUENkVTdnODhxQTViU081UjNhdzNwWl9IN2lMMTNRUmJERG1uZlZKMWxHX2dPMU13VWlyMnFqQjBvN053?oc=5",
+          "source": "Tsüri",
+          "date": "4. Dec 2026"
         }
       ]
     },
@@ -36,22 +73,16 @@
       "summary": "No relevant news found.",
       "items": [
         {
-          "title": "The Great Urban Silence - Futurist Speaker",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1l3YjJUTlVwMDRGVzRlWTk1S3ZRdlNndjQzS0pBVGRhUnFNM1RlN2NkaFY2b2YtUnc5LXZ6VTdhNXp3Yi03Q2JHTzFYeTU4WExRZ0ZkaTdmRXFTWWthalZ2UzVsMWtXMXg0SEEtdXBXanhwRVhoR0kzd0dleUx1eHRiMA?oc=5",
-          "source": "Futurist Speaker",
-          "date": "3. Dec 2026"
-        },
-        {
           "title": "The quiet artist making noise across Europe: What Nico Paz and Lionel Messi have in common - Nogomania",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVENVWElVT3VIbll0UUgzbW1XaHV6VTFUVVFkZV9rRWRqVG84QmRKUzF0WE16ejh6UmljeHlnb2hNUXdsa3FZVnRJaDFNb1p2eERWOVBQSTluMk00V0JLS2U1aURMbGVDWUJxWlZLX2FHVWRpcjBkWnpXLTVwVjIzOU1iM1NJQ19QRWFWZmxmeVFJMWo0NDJ0TEdGdmNlRDkzcmo3cDJUWEM2WU9RVDRrLVNwV0FWMjk5Z2Jj?oc=5",
           "source": "Nogomania",
           "date": "3. Dec 2026"
         },
         {
-          "title": "The best noise cancelling headphones for all budgets, based on our extensive testing - TechRadar",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcnBBNVQ3X3BrTW5PRUtOMHhEZWhoaU42NXROaGdIZzNtU2tmVWNLYTRKdjd5eW5nNllXN0FpYkdiU1Q0ZDYwa0RlakZGMVMyUmg4STFRQUFtMUo1QmVReUFVUzAwTUVod2FTdzYyb3l3SFJ2bHYwUTN6UXZSTUZxR0psSmh3Zw?oc=5",
-          "source": "TechRadar",
-          "date": "27. Nov 2026"
+          "title": "The Great Urban Silence - Futurist Speaker",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1l3YjJUTlVwMDRGVzRlWTk1S3ZRdlNndjQzS0pBVGRhUnFNM1RlN2NkaFY2b2YtUnc5LXZ6VTdhNXp3Yi03Q2JHTzFYeTU4WExRZ0ZkaTdmRXFTWWthalZ2UzVsMWtXMXg0SEEtdXBXanhwRVhoR0kzd0dleUx1eHRiMA?oc=5",
+          "source": "Futurist Speaker",
+          "date": "3. Dec 2026"
         }
       ]
     },
