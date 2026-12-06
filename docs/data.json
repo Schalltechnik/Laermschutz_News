@@ -1,16 +1,22 @@
 {
-  "generated": "05. December 2026, 12:29 UTC",
+  "generated": "06. December 2026, 12:27 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
       "icon": "🏞️",
       "color": "#1a5c38",
-      "summary": "Die Forderung nach Lärmblitzern in der Steiermark, vor allem auf Landesstraßen, zeigt den wachsenden Druck, gegen übermäßigen Verkehrslärm durch laute Fahrzeuge und Motorräder vorzugehen. Solche Geräte könnten künftig helfen, besonders lärmbelastete Strecken besser zu überwachen und die Anrainer zu entlasten, wobei dafür noch rechtliche und politische Entscheidungen nötig wären.",
+      "summary": "Die Forderung nach Lärmblitzern in der Steiermark, vor allem auf Landesstraßen, zielt darauf ab, die Lärmbelastung durch besonders laute Fahrzeuge zu verringern und die Anrainer zu entlasten. Die Tiefenbohrung der OMV im Südosten von Graz könnte während der Bohrarbeiten eine mögliche Lärmquelle für die umliegende Bevölkerung sein, wobei den Titeln keine konkreten Angaben zur Lärmbelastung zu entnehmen sind.",
       "items": [
         {
           "title": "Lärmblitzer auch für die Steiermark gefordert – vor allem auf Landesstraßen - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeFE2Vm51Uzg1VUhyclpwbnI1RDBhYVU3R3hralZuX1VWczVwSW42bGpvOGh5Vk9sTlpJTXpxMWhCTnVFRUFtTjRwa3pCTlFxakxhV2tMNk1wbWNBSVFWTFFZempLcmxRU1VscUtHMmJQeXBYTlBESlBpUmNQOGNGVnFGaGxtSTctM1BnNk10WURBd1FwNjRfQ1gwNW90aWpEeDdBSkpxWndCSW1jUFJmaWp3UVlhUTdhY2xyYjRSd1NMNEJneWtlSmM3Q1gtNHpkYzhPeC1LcTJ3T3l0dEFBR3pVR3VvTlR4?oc=5",
           "source": "MeinBezirk.at",
+          "date": "5. Dec 2026"
+        },
+        {
+          "title": "O‘zapft wird: OMV startet Tiefenbohrung im Südosten von Graz - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1p0UkFaY2ptRThoc2p1aUE4RmtBbWFrSEtDbllITENhcmFIQ3VvdEF4Q2ZvMWR2RUgxeFV5UjVSbVJLclFIZEV0ay1nNzM3VTB1dExjRVpXMTJuNjV3Q1d5bTk1ZWxhcFdVVWEzd0YtTjNkM29laHhQanUxY1lKbFZ3UjNDYjMzWE9UOXA1Ri1feGM2NG1ScWlmT0lCR2hIQi0zbmJOUnE?oc=5",
+          "source": "Kleine Zeitung",
           "date": "5. Dec 2026"
         }
       ]
@@ -19,14 +25,21 @@
       "label": "Österreich",
       "icon": "🇦🇹",
       "color": "#c8102e",
-      "summary": "Keine aktuellen Meldungen gefunden.",
-      "items": []
+      "summary": "Keine relevanten Meldungen gefunden.",
+      "items": [
+        {
+          "title": "Nächtlicher Crash auf der B76: Auto krachte gegen Lärmschutzwand - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRWVXTGxQQ2VHQVRkemNydms2Z25tNF9GVVlFSTJxRTJUeHhwQzYxZ0cwTFRKN1lCV1ZhWGpVRUx0NUw2YU5VRDhhNkRGOGpNRzF1WS1XdnRmR1UzbGtIeWdOWTk0V2xwZzA3XzV6Qk5DYVdYQzFIVE43ek5VRmpxZkFGNDlkVmc4elB5OWg5VWVIMUVnZ3pkWWxIZXpKRnVvSkNxbFhZZXo?oc=5",
+          "source": "5 Minuten",
+          "date": "29. Nov 2026"
+        }
+      ]
     },
     "dach": {
       "label": "DACH",
       "icon": "🏔️",
       "color": "#5a5a5a",
-      "summary": "Aus der Schweiz gibt es mehrere Lärmthemen: In Zürich wird die Tempo-30-Politik überraschend geändert, was Tram und Bus Millionen kosten soll, während in Kriens (Kanton Luzern) die nur teilweise Umsetzung von Tempo 30 kritisiert wird. Außerdem hat die Schweiz Einschränkungen für lautes Feuerwerk befürwortet, und beim Fluglärm in Zürich steigen die Belastungszahlen (rund 56'000 Betroffene), wobei es laut NZZ auch positive Entwicklungen gibt. Meldungen aus Deutschland oder von der DEGA liegen nicht vor.",
+      "summary": "Aus der Schweiz gibt es mehrere Meldungen zum Lärmschutz: In Zürich steigt die Zahl der vom Fluglärm Betroffenen auf 56'000, wobei leisere Triebwerke Wirkung zeigen, der ZFI-Richtwert aber weiterhin überschritten wird. Zudem sorgt die Kehrtwende der Stadt Zürich bei Tempo 30 für Millionenkosten bei Tram und Bus, und die Schweiz stimmt Einschränkungen bei lautem Feuerwerk zu. Aus Deutschland wird eine Studie zu Infraschall von Windrädern gemeldet, die Veränderungen an Blutgefäßen nachweist; Meldungen oder Veranstaltungen der DEGA sind in den Titeln nicht enthalten.",
       "items": [
         {
           "title": "Umfrage: Hörgeräte immer noch unbeliebt - Aerzteblatt.de",
@@ -35,16 +48,16 @@
           "date": "5. Dec 2026"
         },
         {
+          "title": "Infraschall von Windrädern: Studie weist Veränderungen an Blutgefäßen nach - Blackout News",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQXzNPSXZKTU83YmtFb0NUczE0c0daMHhncHN0dTRpYmktRzR5LTJuNmo2SE9SZXRwYmdON1JQbVFLQ3lDVGwzck1tZjJPZEhqWkVMeWtNOWFZX1F2dUxPcHVHbE1Sak1LOFZZVzNJbkx5dVVWa1h2Z2NoOVEwcEw5eUhWMU1ZRHBKODYyYUtTdl9qRWRTOHkzaFlEVkVMWkpxekRpZmJjR0NTNE5uTmRzam1sSQ?oc=5",
+          "source": "Blackout News",
+          "date": "5. Dec 2026"
+        },
+        {
           "title": "Zürich ändert plötzlich die Meinung zu Tempo 30 – das kostet Tram und Bus Millionen - Schweiz heute",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3lTdGoza1BVTmU5YTREeWREdEhSOXJxakV6YXE3VGNYN0ZkZ0cweGxNaXZFM21HY0hFQmFMX1k0Tmpxd2ZLOUlCZGNHXzNSN2h1MWdRejNacHk0Wmt0UGdNcjlJQmstcUphaEdUX1hXSl9JNV9qN2F0bjM0aUZ1NmpPYThSWGktYWtHcTE0Z1ROLVVDTkt3Mi1BY215b1RiakE?oc=5",
           "source": "Schweiz heute",
           "date": "5. Dec 2026"
-        },
-        {
-          "title": "Tempo 30 nur halb umgesetzt: Kritik am Kanton Luzern in Kriens - Luzerner Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMW1PX0xPVUZueWhwLVQ3WEZuWDNfUThNb29TTFBpaTJZTk16SWJXdE1SZDk2aWUwWFo1a3FRZnhBcUR5WDFHYXVkREdOV1ZOMTUyNFNFcTE1OGdfXzAyYkRGMUhPM3lHWlVwX3VjWU9YNmZweHBvX0wtdjRCWHFUMDVPcTNxeFVpVEMyc2wxbWpVTFcyWlZUdUl6ZVFSUXY3eDdQakJUTDI4LWR2TlpsU1ZFTjdGT1pOYVhmQ25GUDZMRnA5b1pUQW9oLUZtcUFMUXVzZW13?oc=5",
-          "source": "Luzerner Zeitung",
-          "date": "2. Dec 2026"
         },
         {
           "title": "Schweiz sagt Ja zu Einschränkungen bei lautem Feuerwerk - imTicker",
@@ -59,6 +72,12 @@
           "date": "4. Dec 2026"
         },
         {
+          "title": "Leisere Triebwerke zeigen Wirkung – ZFI-Richtwert nach wie vor überschritten - Kanton Zürich",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcG5oZU1RdHRtQUtEOVVsOGJTdDk2WTczZlB3VVYtUXZBb2RpdDlaVWs2Vi1MYnlTeVVfWUVHTnRSUUwyd2lVcFBVNkVFVkpjRm5pMW5XcXBCZE1iMzNQODY0SkVhYTNjN1JWcVd4M2o5al81X3hFQXpCQ1FJNURWNU1DTFphZjdiclo3LW5URE5iUTVaVGUxMmQ0TXNUSnNNT3FGRDVmdzlyVDA4MkFDUW5hd1EwRTMxRWJXRDh0UE9uaGNSeGQtWjc5bHpxUzNvLXBiYXJDNkFUMDZC?oc=5",
+          "source": "Kanton Zürich",
+          "date": "4. Dec 2026"
+        },
+        {
           "title": "56’000 Zürcher:innen leiden unter Fluglärm - Tsüri",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVakQtQWxIOUZGSHZxYjhtcXVNUHF5azJlNDA3WndiZ0h6THlCdDlVYWZNUENkVTdnODhxQTViU081UjNhdzNwWl9IN2lMMTNRUmJERG1uZlZKMWxHX2dPMU13VWlyMnFqQjBvN053?oc=5",
           "source": "Tsüri",
@@ -70,18 +89,24 @@
       "label": "Europa",
       "icon": "🇪🇺",
       "color": "#003399",
-      "summary": "No relevant news found.",
+      "summary": "A German study reports that overhead-line (electric) trucks cut simulated motorway noise only modestly. This suggests that electrifying heavy freight may offer limited noise-control benefits for European transport and environmental noise policy. The other headlines do not clearly relate to European noise control policy.",
       "items": [
         {
-          "title": "The quiet artist making noise across Europe: What Nico Paz and Lionel Messi have in common - Nogomania",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVENVWElVT3VIbll0UUgzbW1XaHV6VTFUVVFkZV9rRWRqVG84QmRKUzF0WE16ejh6UmljeHlnb2hNUXdsa3FZVnRJaDFNb1p2eERWOVBQSTluMk00V0JLS2U1aURMbGVDWUJxWlZLX2FHVWRpcjBkWnpXLTVwVjIzOU1iM1NJQ19QRWFWZmxmeVFJMWo0NDJ0TEdGdmNlRDkzcmo3cDJUWEM2WU9RVDRrLVNwV0FWMjk5Z2Jj?oc=5",
-          "source": "Nogomania",
-          "date": "3. Dec 2026"
+          "title": "Overhead Line Trucks Reduce Simulated Motorway Noise Modestly in German Study - Bioengineer.org",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTjZqU2JGR3EtbUpYdXVfUHQ0SGxrODNhMXNsQ1ZqYnBlTkIzWEd4VnFyTmpCdU5peVFUdUh0Y3IwOHJDOUpkaTRTVTNiWlZpb0g0bkNjSXV4WEVhcUVXNkdqYndKUUpXNGhoM0UwemVwbzBqTVFFdjJKOFlfeG5BZnljOFJLNVNrcmZ5cGVvNk95RlNzVUNlX2hGNDk3VHlJMWNVOA?oc=5",
+          "source": "Bioengineer.org",
+          "date": "6. Dec 2026"
         },
         {
           "title": "The Great Urban Silence - Futurist Speaker",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1l3YjJUTlVwMDRGVzRlWTk1S3ZRdlNndjQzS0pBVGRhUnFNM1RlN2NkaFY2b2YtUnc5LXZ6VTdhNXp3Yi03Q2JHTzFYeTU4WExRZ0ZkaTdmRXFTWWthalZ2UzVsMWtXMXg0SEEtdXBXanhwRVhoR0kzd0dleUx1eHRiMA?oc=5",
           "source": "Futurist Speaker",
+          "date": "3. Dec 2026"
+        },
+        {
+          "title": "The quiet artist making noise across Europe: What Nico Paz and Lionel Messi have in common - Nogomania",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVENVWElVT3VIbll0UUgzbW1XaHV6VTFUVVFkZV9rRWRqVG84QmRKUzF0WE16ejh6UmljeHlnb2hNUXdsa3FZVnRJaDFNb1p2eERWOVBQSTluMk00V0JLS2U1aURMbGVDWUJxWlZLX2FHVWRpcjBkWnpXLTVwVjIzOU1iM1NJQ19QRWFWZmxmeVFJMWo0NDJ0TEdGdmNlRDkzcmo3cDJUWEM2WU9RVDRrLVNwV0FWMjk5Z2Jj?oc=5",
+          "source": "Nogomania",
           "date": "3. Dec 2026"
         }
       ]
