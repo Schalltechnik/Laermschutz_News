@@ -1,11 +1,11 @@
 {
-  "generated": "08. December 2026, 14:48 UTC",
+  "generated": "09. December 2026, 17:13 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
       "icon": "🏞️",
       "color": "#1a5c38",
-      "summary": "Aus der Steiermark wird die Einführung von Lärmblitzern gefordert, vor allem auf Landesstraßen, um Anrainerinnen und Anrainer besser vor Verkehrslärm zu schützen. Die Meldung zur OMV-Tiefenbohrung im Südosten von Graz ist für den Lärmschutz nur indirekt relevant, könnte aber bei Bohrarbeiten für die Nachbarschaft Lärmbelastungen mit sich bringen.",
+      "summary": "Aus der Steiermark wird die Einführung von Lärmblitzern gefordert, vor allem auf Landesstraßen, um die Lärmbelastung durch laute Fahrzeuge zu verringern. Die Tiefenbohrung der OMV im Südosten von Graz hat mit Lärmschutz keinen erkennbaren Bezug und bleibt daher unberücksichtigt.",
       "items": [
         {
           "title": "Lärmblitzer auch für die Steiermark gefordert – vor allem auf Landesstraßen - MeinBezirk.at",
@@ -32,7 +32,7 @@
       "label": "DACH",
       "icon": "🏔️",
       "color": "#5a5a5a",
-      "summary": "Beim Umgebungslärm in Deutschland stehen Schienenlärm und Lärmschutz im Fokus: In Ratingen fordert die SPD Klarheit über den Lärmschutz an der Westbahn, Südhessen setzt sich im Bundestag für besseren Lärmschutz an der ICE-Neubaustrecke ein, und in Vachendorf ist wegen der Korridorsanierung RO-SZ vorerst kein Lärmschutz in Sicht; zudem warnt eine Studie, dass Infraschall von Windrädern die Blutgefäße verändern könnte. In der Schweiz zeigt sich beim Fluglärm in Zürich ein gemischtes Bild: Leisere Triebwerke wirken, der ZFI-Richtwert wird aber weiterhin überschritten, und rund 56'000 Personen sind betroffen, während in Löhningen (Schaffhausen) Velostreifen und Lärmschutz geplant werden; Meldungen der DEGA liegen nicht vor.",
+      "summary": "Aus Deutschland wird berichtet, dass die SPD in Ratingen Klarheit über den Lärmschutz an der Westbahn fordert, während bei der Korridorsanierung Rosenheim–Salzburg in naher Zukunft kein Lärmschutz für Vachendorf in Sicht ist. In der Schweiz sorgt Zürichs Kehrtwende bei Tempo 30 für Millionenkosten bei Tram und Bus, und rund um den Flughafen Zürich wirken leisere Triebwerke und weniger nächtlicher Fluglärm trotz mehr Flügen, wobei der ZFI-Richtwert weiterhin überschritten bleibt und etwa 56’000 Menschen vom Fluglärm betroffen sind.",
       "items": [
         {
           "title": "Umfrage: Hörgeräte immer noch unbeliebt - Aerzteblatt.de",
@@ -47,22 +47,10 @@
           "date": "5. Dec 2026"
         },
         {
-          "title": "Infraschall von Windrädern: Studie weist Veränderungen an Blutgefäßen nach - Blackout News",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQXzNPSXZKTU83YmtFb0NUczE0c0daMHhncHN0dTRpYmktRzR5LTJuNmo2SE9SZXRwYmdON1JQbVFLQ3lDVGwzck1tZjJPZEhqWkVMeWtNOWFZX1F2dUxPcHVHbE1Sak1LOFZZVzNJbkx5dVVWa1h2Z2NoOVEwcEw5eUhWMU1ZRHBKODYyYUtTdl9qRWRTOHkzaFlEVkVMWkpxekRpZmJjR0NTNE5uTmRzam1sSQ?oc=5",
-          "source": "Blackout News",
-          "date": "5. Dec 2026"
-        },
-        {
           "title": "Politik in Ratingen: SPD fordert Klarheit über Lärmschutz an der Westbahn - RP Online",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX1RkZktyenJMak9OeVZwR3BmQkZ0OGtrc1pJY2lfN1hzMlJ3NnVXUzN0c25ZZy1DeEU1Z0JrYmJEejJ6Q3otXzNXMUJmbURSTTJlLWF5a2pzOE15R3piQVZHMjIyczNoLWlhVkh3M0c2WmNuNGdMS0NpS3VqdnhqcjVCbnA0NW1KX1pkV3N4RU93UnZuTzBfay03bFA3SmNVdFpQV256cVc4NlZrcU1UN0tfVGZoVWFwX004?oc=5",
           "source": "RP Online",
           "date": "8. Dec 2026"
-        },
-        {
-          "title": "ICE-Neubaustrecke: Südhessen kämpft im Bundestag für mehr Lärmschutz - Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamdic1Y4U0RqcUVfOGpUc092SnNGQThYRDRkQVc1TjBDMWFUaGMyaWthdXNxVnVsSERUWUhmZ1hzd1BLaC1hRHQ1MUZrVGgwNDhzN0ZqRVNWU1dyNkM1ZDZza09UTE1qYUJzTVNSSlJ0cEJNdEh5b0VxTHJKb29tMHctVnVHUGFGRl9lY3BnemJQbXJPUmhmb1pmOEhGd0JiR0pxcU1RUFNVTjdVYWRibUlFVWNXYkF6bG5KaFRVUENvQQ?oc=5",
-          "source": "Frankfurter Rundschau",
-          "date": "7. Dec 2026"
         },
         {
           "title": "Kein Lärmschutz in naher Zukunft: Korridorsanierung RO-SZ - Bedeutung für Vachendorf - myheimat.de",
@@ -71,10 +59,10 @@
           "date": "5. Dec 2026"
         },
         {
-          "title": "Velostreifen und Lärmschutz für Löhningen - Schaffhausen24",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM1czamlFMmw4amppdnFxRjZ4SmF1Mk1oUy1PQmhkRVhPQmNFTHEtUU1SaFNfSzhzenFxY29sWGFnT1VjS28tVzFoSjRZNHBzTTluN2ZjMnFaLXZsX1JZVmRGRW96RGJmMHE4UVU3WHRHVV9JQ0g0bk1pcWwyb0pnNVVTZWZyUHdJU2VuQVJjYw?oc=5",
-          "source": "Schaffhausen24",
-          "date": "7. Dec 2026"
+          "title": "Zürich ändert plötzlich die Meinung zu Tempo 30 – das kostet Tram und Bus Millionen - Schweiz heute",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3lTdGoza1BVTmU5YTREeWREdEhSOXJxakV6YXE3VGNYN0ZkZ0cweGxNaXZFM21HY0hFQmFMX1k0Tmpxd2ZLOUlCZGNHXzNSN2h1MWdRejNacHk0Wmt0UGdNcjlJQmstcUphaEdUX1hXSl9JNV9qN2F0bjM0aUZ1NmpPYThSWGktYWtHcTE0Z1ROLVVDTkt3Mi1BY215b1RiakE?oc=5",
+          "source": "Schweiz heute",
+          "date": "5. Dec 2026"
         },
         {
           "title": "Leisere Triebwerke zeigen Wirkung – ZFI-Richtwert nach wie vor überschritten - Kanton Zürich",
@@ -93,6 +81,12 @@
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVakQtQWxIOUZGSHZxYjhtcXVNUHF5azJlNDA3WndiZ0h6THlCdDlVYWZNUENkVTdnODhxQTViU081UjNhdzNwWl9IN2lMMTNRUmJERG1uZlZKMWxHX2dPMU13VWlyMnFqQjBvN053?oc=5",
           "source": "Tsüri",
           "date": "4. Dec 2026"
+        },
+        {
+          "title": "Flughafen Zürich: Weniger nächtlicher Fluglärm trotz mehr Flügen - imTicker",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOURpV3lOTkZyR1BLVGUwLVFWeGdFc2dXUHdiV1NiMkNZR1J4T1VJX2dMYVphVVowcGsyb2ZoVkZVWDl2LUl2enJfREp6dmpjbDY2bFBwVi03Z1NjWExyTkxxTS1DM2VmbGc0a0NrbW55TVIzTTl3NnlobTZYRzZyc0JyQXpFVkdGY2JPTnFGSUcyQQ?oc=5",
+          "source": "imTicker",
+          "date": "9. Dec 2026"
         }
       ]
     },
@@ -100,8 +94,14 @@
       "label": "Europa",
       "icon": "🇪🇺",
       "color": "#003399",
-      "summary": "No relevant news found.",
+      "summary": "The EU held its first Zero Pollution Forum in Brussels, which is relevant to noise policy because the Zero Pollution agenda includes targets to cut noise pollution from transport. A separate piece titled \"The Great Urban Silence\" seems to discuss quieter cities, though its headline gives no clear link to European regulation.",
       "items": [
+        {
+          "title": "EU Holds First Zero Pollution Forum in Brussels - Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVRhRElURVMydGFMcm5aRlQ4WEVhUE5zaEFKbzJHMXIwWGZnMmN3aUhfX3hoRnY3RF84YUgzTGxRTlJFZko1eWJwd1dzeExRWEhOSGNRQ0N4ZjA3ajhGREhJR180bmVZWUMzNkdaWDRZMlExYlh3bEVCTm5UM01lZl9Idw?oc=5",
+          "source": "Wisevoter",
+          "date": "8. Dec 2026"
+        },
         {
           "title": "The quiet artist making noise across Europe: What Nico Paz and Lionel Messi have in common - Nogomania",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVENVWElVT3VIbll0UUgzbW1XaHV6VTFUVVFkZV9rRWRqVG84QmRKUzF0WE16ejh6UmljeHlnb2hNUXdsa3FZVnRJaDFNb1p2eERWOVBQSTluMk00V0JLS2U1aURMbGVDWUJxWlZLX2FHVWRpcjBkWnpXLTVwVjIzOU1iM1NJQ19QRWFWZmxmeVFJMWo0NDJ0TEdGdmNlRDkzcmo3cDJUWEM2WU9RVDRrLVNwV0FWMjk5Z2Jj?oc=5",
@@ -120,7 +120,7 @@
       "label": "Wissenschaft",
       "icon": "🔬",
       "color": "#1a6b3c",
-      "summary": "A market report from openPR.com projects that the United States acoustical analysis services market will see significant shifts through 2033, which suggests changing demand and investment in acoustic testing, modeling, and consulting. The headline gives no technical details, so the specific drivers and affected sectors remain unclear. The Oklahoma State University headline on nature-inspired multifunctional protective materials does not clearly relate to acoustics, so I left it out.",
+      "summary": "A market report from openPR.com projects that the United States acoustical analysis services market will shift significantly through 2033. The headline gives no detail on the drivers, but it suggests changing demand and growth in acoustic consulting, testing, and analysis services. The Oklahoma State University headline on nature-inspired multifunctional materials gives no sign of an acoustic focus, so I left it out.",
       "items": [
         {
           "title": "Inspired by Nature, Engineered for Protection: OSU research improves multifunctional materials - news.okstate.edu",
