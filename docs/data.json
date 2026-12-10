@@ -1,17 +1,23 @@
 {
-  "generated": "09. December 2026, 17:13 UTC",
+  "generated": "10. December 2026, 18:47 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
       "icon": "🏞️",
       "color": "#1a5c38",
-      "summary": "Aus der Steiermark wird die Einführung von Lärmblitzern gefordert, vor allem auf Landesstraßen, um die Lärmbelastung durch laute Fahrzeuge zu verringern. Die Tiefenbohrung der OMV im Südosten von Graz hat mit Lärmschutz keinen erkennbaren Bezug und bleibt daher unberücksichtigt.",
+      "summary": "Auf Landesstraßen in der Steiermark wird derzeit verstärkt die Einführung von Lärmblitzern gefordert, um Verkehrslärm wirksamer einzudämmen. Die Meldungen zum Bahnlärm am Wörthersee in Kärnten und zur OMV-Tiefenbohrung im Südosten von Graz betreffen den Lärmschutz in der Steiermark nicht oder nur unklar und bleiben daher unberücksichtigt.",
       "items": [
         {
           "title": "Lärmblitzer auch für die Steiermark gefordert – vor allem auf Landesstraßen - MeinBezirk.at",
           "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeFE2Vm51Uzg1VUhyclpwbnI1RDBhYVU3R3hralZuX1VWczVwSW42bGpvOGh5Vk9sTlpJTXpxMWhCTnVFRUFtTjRwa3pCTlFxakxhV2tMNk1wbWNBSVFWTFFZempLcmxRU1VscUtHMmJQeXBYTlBESlBpUmNQOGNGVnFGaGxtSTctM1BnNk10WURBd1FwNjRfQ1gwNW90aWpEeDdBSkpxWndCSW1jUFJmaWp3UVlhUTdhY2xyYjRSd1NMNEJneWtlSmM3Q1gtNHpkYzhPeC1LcTJ3T3l0dEFBR3pVR3VvTlR4?oc=5",
           "source": "MeinBezirk.at",
           "date": "5. Dec 2026"
+        },
+        {
+          "title": "Über 4.000 Warntöne am Tag: Ärger über Bahnlärm am Wörthersee wächst - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbkoxWmpDQ3ExcnhMU0dCUTdFdC1HSGRJOUZGX0hxdnQycE85c2dkWmotTlBGWGx1QWVsNUdlWUZSZVEwdnNiVjFQTGJEb2lzSUFQaklDNEYyZWpJTzdEczFnSlBaTHp3M2RiM1RnNDNvR0JNb1lHYkVraDUxYWl6TVRTLWlVdk5tLXJIVDFZWWEycnB0WElhZ1AtUlNxSEdrU0liX3VwdldHX0hUdVVTS2hPc0ZiM1ZV?oc=5",
+          "source": "5 Minuten",
+          "date": "9. Dec 2026"
         },
         {
           "title": "O‘zapft wird: OMV startet Tiefenbohrung im Südosten von Graz - Kleine Zeitung",
@@ -25,14 +31,27 @@
       "label": "Österreich",
       "icon": "🇦🇹",
       "color": "#c8102e",
-      "summary": "Keine aktuellen Meldungen gefunden.",
-      "items": []
+      "summary": "Wörthersee-Gemeinden beklagen eine zu hohe Lärmbelastung durch den Bahnverkehr, was die Frage nach wirksamen Lärmschutzmaßnahmen an Bahnstrecken in Kärnten aufwirft. Die Meldung zu den neuen Wiener Regeln für Kurzzeitvermietung 2026 hat dagegen keinen erkennbaren Lärmschutzbezug und bleibt daher unberücksichtigt.",
+      "items": [
+        {
+          "title": "Wörthersee-Gemeinden klagen über zu viel Bahnlärm - Salzburger Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWldzNm90TUJETVNiTGhrT3Y4RV9SRUhNellqOTdRMHk1RWx6NTdZcGswd0xWU2JMOWEyVHM1QjZnTDVud3BmOEx6aGdvb0FjYkVQX05KRFZkOVJjS3R0bklfSjRMUWdtMm16ZzdMcUNxTm5Jck9VeG9USnl1MmVOYXU3YUlSSEZHdFVUUmN3QlBFbE5uVHRXaXJRNk84dGhGU08xYQ?oc=5",
+          "source": "Salzburger Nachrichten",
+          "date": "9. Dec 2026"
+        },
+        {
+          "title": "Kurzzeitvermietung Wien 2026: Neue Regeln für Airbnb - Die unabhängige Immobilien Redaktion",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcXNGOTUxTEVLWUd3TXE4b2lOdUtpNE1FZlBrM3ZRTEFSaXo4aDhyb3dJcXFnS0RrdXh1U1BZNWpQSnE5ZThuS3VpYkVicmlFd1JZX3pDVTVSeXdLb0lLR0xod3BDNVdzem5LcVJoR1VZelZTMEVTM0h5ODk3V3Z6dEdmS1VxOWh2VUNJWWo1WUtWSVBxcG5tZkVYMA?oc=5",
+          "source": "Die unabhängige Immobilien Redaktion",
+          "date": "10. Dec 2026"
+        }
+      ]
     },
     "dach": {
       "label": "DACH",
       "icon": "🏔️",
       "color": "#5a5a5a",
-      "summary": "Aus Deutschland wird berichtet, dass die SPD in Ratingen Klarheit über den Lärmschutz an der Westbahn fordert, während bei der Korridorsanierung Rosenheim–Salzburg in naher Zukunft kein Lärmschutz für Vachendorf in Sicht ist. In der Schweiz sorgt Zürichs Kehrtwende bei Tempo 30 für Millionenkosten bei Tram und Bus, und rund um den Flughafen Zürich wirken leisere Triebwerke und weniger nächtlicher Fluglärm trotz mehr Flügen, wobei der ZFI-Richtwert weiterhin überschritten bleibt und etwa 56’000 Menschen vom Fluglärm betroffen sind.",
+      "summary": "Das Umweltbundesamt hat die Lärmbilanz 2025 veröffentlicht, und in Deutschland rückt der Lärmschutz an Bahnstrecken erneut in den Fokus: In Südhessen kämpft man im Bundestag bei der ICE-Neubaustrecke für mehr Schutz, in Ratingen fordert die SPD Klarheit zur Westbahn, und in Vachendorf ist wegen der Korridorsanierung Rosenheim–Salzburg vorerst kein Lärmschutz in Sicht. In der Schweiz zeigen leisere Triebwerke am Flughafen Zürich Wirkung, und der nächtliche Fluglärm sinkt trotz mehr Flügen, doch der ZFI-Richtwert wird weiterhin überschritten und rund 56’000 Menschen im Kanton Zürich sind noch betroffen. Auch das Böllerverbot, für das Schweizer gestimmt haben, zeigt, wie wichtig das Thema Lärm dort ist. Meldungen der DEGA lagen nicht vor.",
       "items": [
         {
           "title": "Umfrage: Hörgeräte immer noch unbeliebt - Aerzteblatt.de",
@@ -41,10 +60,22 @@
           "date": "5. Dec 2026"
         },
         {
+          "title": "Lärmbilanz 2025 - Umweltbundesamt",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EcEJ3WXpDZXhFMTYtclMzeG1faGdVTXJkRDNOeklWOC1WbFQ4SzRUeGhkdmcyWVRESzdrTnkyZFp3U1pqSHBfWkRNUFdWbWtiUWMtb1pMenJCdGFfNUJiVVc0RU5RYUV5aTVHMg?oc=5",
+          "source": "Umweltbundesamt",
+          "date": "10. Dec 2026"
+        },
+        {
           "title": "Silvester ohne Böllerlärm - Flughäfen bieten Tieren Zuflucht - Onetz",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdjhlY2xnVFE0LW1TUUZMUWxQN2ZOZElZMkJQMDFnZWVlTXdHQV90VzJwU0lCQVlDTDhvOFl2cWhEaUdyMVV4ZDlTTEFWSmM4UGV0c1dMSEdjb2Jyd25weHV1dDJVUldCY014U2tQYXRyZ29BY0FBX2ZIdE5KclRXLUJIRVVsNjdCMzZXajFaQzdkcmZoc1lvX3VobXExVlhGQVpMZmJIblhVcXh2YXZTa1E5WFJVdkNyd05aZFBjc1k?oc=5",
           "source": "Onetz",
           "date": "5. Dec 2026"
+        },
+        {
+          "title": "„Tierschutz und Tradition schließen sich nicht aus“: Deshalb stimmten Schweizer für ein Böllerverbot - Südkurier",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbFhRT0dERTV4akJkTWhxd3FjVExSX3hOblFlaXI1RjhRQU9KVFZucm10NzR3ek9DX2NGMkt0NXRMc0lwZkpxcjNXOHhBYURjazFLZlFwdzZRb0RyMG1UbTdSMVV2dGhHejMtbWFTckZrRjVjdW54Slp4b19CNEVoR2lrTmZpTFEyVE1JNVQxZ3pzM1ZWZ0VpVXdzZFcyazQ5NmRaQ2xnRmtCS0JfRGdGZndZZUpJUmJXbWJpMmFTamQtVjV3VjZwbEZmYWczQV9vNmhUbDA5cTl3ZG51a1FyRUdkejZ5cUc4LXo4?oc=5",
+          "source": "Südkurier",
+          "date": "9. Dec 2026"
         },
         {
           "title": "Politik in Ratingen: SPD fordert Klarheit über Lärmschutz an der Westbahn - RP Online",
@@ -53,15 +84,15 @@
           "date": "8. Dec 2026"
         },
         {
+          "title": "ICE-Neubaustrecke: Südhessen kämpft im Bundestag für mehr Lärmschutz - Frankfurter Rundschau",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa0wxS1pXdTd4MDhUYXFhclpKQkxUUnEwX2dLTUJfdlJGblJqZmtJUy0wbFNYbklVZ2gzUWZ0UkpXUjM0Xy1nSkZBd1N5MTRCTDJTclpQNS03SWtDU2VrOGtjbHd0SHRwTzg0M1h5QmtrLU4tLV9MSVk1U1dMUmhnLTRuTUdFN1NLMlZDSVZSQUdQelFDc2hreWhJMjJEU2NKNGF2S1gwRDZJSHhxR19KRlN5T25JdzJ5azhWUWE1enhjbUgyc01z?oc=5",
+          "source": "Frankfurter Rundschau",
+          "date": "7. Dec 2026"
+        },
+        {
           "title": "Kein Lärmschutz in naher Zukunft: Korridorsanierung RO-SZ - Bedeutung für Vachendorf - myheimat.de",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWGQ1WVEtRno5VktUcVU3SFlKaG9kUDV5YmRhNjE1VXROR1pKbG5iaTlFM21RRXNMdFRudVBFWUwxTE80VW01eC1Ga1ZXekdjRVlkcU1QUTR1Z3lyb0MtMWRja0FwRUotcHdBRzVzOUdtQzg4cDltTi1FYVlwMmItU3RkTGpQQ2RJY0xWRTNBalhpME5sazRhdjdhcWQ2a1ZLNVpDMTB1OC03anhj?oc=5",
           "source": "myheimat.de",
-          "date": "5. Dec 2026"
-        },
-        {
-          "title": "Zürich ändert plötzlich die Meinung zu Tempo 30 – das kostet Tram und Bus Millionen - Schweiz heute",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3lTdGoza1BVTmU5YTREeWREdEhSOXJxakV6YXE3VGNYN0ZkZ0cweGxNaXZFM21HY0hFQmFMX1k0Tmpxd2ZLOUlCZGNHXzNSN2h1MWdRejNacHk0Wmt0UGdNcjlJQmstcUphaEdUX1hXSl9JNV9qN2F0bjM0aUZ1NmpPYThSWGktYWtHcTE0Z1ROLVVDTkt3Mi1BY215b1RiakE?oc=5",
-          "source": "Schweiz heute",
           "date": "5. Dec 2026"
         },
         {
@@ -94,33 +125,14 @@
       "label": "Europa",
       "icon": "🇪🇺",
       "color": "#003399",
-      "summary": "The EU held its first Zero Pollution Forum in Brussels, which is relevant to noise policy because the Zero Pollution agenda includes targets to cut noise pollution from transport. A separate piece titled \"The Great Urban Silence\" seems to discuss quieter cities, though its headline gives no clear link to European regulation.",
-      "items": [
-        {
-          "title": "EU Holds First Zero Pollution Forum in Brussels - Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVRhRElURVMydGFMcm5aRlQ4WEVhUE5zaEFKbzJHMXIwWGZnMmN3aUhfX3hoRnY3RF84YUgzTGxRTlJFZko1eWJwd1dzeExRWEhOSGNRQ0N4ZjA3ajhGREhJR180bmVZWUMzNkdaWDRZMlExYlh3bEVCTm5UM01lZl9Idw?oc=5",
-          "source": "Wisevoter",
-          "date": "8. Dec 2026"
-        },
-        {
-          "title": "The quiet artist making noise across Europe: What Nico Paz and Lionel Messi have in common - Nogomania",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVENVWElVT3VIbll0UUgzbW1XaHV6VTFUVVFkZV9rRWRqVG84QmRKUzF0WE16ejh6UmljeHlnb2hNUXdsa3FZVnRJaDFNb1p2eERWOVBQSTluMk00V0JLS2U1aURMbGVDWUJxWlZLX2FHVWRpcjBkWnpXLTVwVjIzOU1iM1NJQ19QRWFWZmxmeVFJMWo0NDJ0TEdGdmNlRDkzcmo3cDJUWEM2WU9RVDRrLVNwV0FWMjk5Z2Jj?oc=5",
-          "source": "Nogomania",
-          "date": "3. Dec 2026"
-        },
-        {
-          "title": "The Great Urban Silence - Futurist Speaker",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1l3YjJUTlVwMDRGVzRlWTk1S3ZRdlNndjQzS0pBVGRhUnFNM1RlN2NkaFY2b2YtUnc5LXZ6VTdhNXp3Yi03Q2JHTzFYeTU4WExRZ0ZkaTdmRXFTWWthalZ2UzVsMWtXMXg0SEEtdXBXanhwRVhoR0kzd0dleUx1eHRiMA?oc=5",
-          "source": "Futurist Speaker",
-          "date": "3. Dec 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen gefunden.",
+      "items": []
     },
     "science": {
       "label": "Wissenschaft",
       "icon": "🔬",
       "color": "#1a6b3c",
-      "summary": "A market report from openPR.com projects that the United States acoustical analysis services market will shift significantly through 2033. The headline gives no detail on the drivers, but it suggests changing demand and growth in acoustic consulting, testing, and analysis services. The Oklahoma State University headline on nature-inspired multifunctional materials gives no sign of an acoustic focus, so I left it out.",
+      "summary": "A market report from openPR.com projects that the United States acoustical analysis services market will see significant shifts and impacts through 2033. This points to changing demand and dynamics for acoustic consulting, measurement and analysis services, although the headline gives no specific figures or drivers.",
       "items": [
         {
           "title": "Inspired by Nature, Engineered for Protection: OSU research improves multifunctional materials - news.okstate.edu",
