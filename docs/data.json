@@ -1,17 +1,29 @@
 {
-  "generated": "13. December 2026, 18:17 UTC",
+  "generated": "14. December 2026, 19:55 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
       "icon": "🏞️",
       "color": "#1a5c38",
-      "summary": "Keine relevanten Meldungen gefunden.",
+      "summary": "Relevant für die Steiermark ist ausschließlich die Meldung der Kleinen Zeitung, wonach der Zuglärm der Koralmbahn in der Weststeiermark weiterhin ein Thema bleibt und die Anrainer offenbar nach wie vor mit Lärmbelastungen konfrontiert sind. Die übrigen Meldungen betreffen Kärnten (Wörthersee-Bahnlärm, Ohrstöpsel-Startup) und haben keinen direkten Bezug zu Graz oder der Steiermark.",
       "items": [
+        {
+          "title": "Laute Nachbarn und schlaflose Nächte: Junger Kärntner startet mit Ohrstöpsel durch - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYWRNd19DTW40TTZ1MVRTS1V0SVgzdlltMHVBU0tvQ1h1RFZCT1dMNlJjX0R0MlRYbmhPVmhUbUVxS2JvZnJmRlRhVU4zcDZmOEhNWnNtYTNXSk5OVS03bUtwbkt3bDVDQzhsZ2FVblJiMjR3MUpmSTQzU09zOS1FYnFQSzhDdU45RVNfdnZYT1YwOE8zVmpTYjljOFVoYUZVT1ZnRG5taFQ2OFpoRllpbUIxQWdGV3RCaXEwUklqMl9KRlN6dktQZ1dn?oc=5",
+          "source": "5 Minuten",
+          "date": "12. Dec 2026"
+        },
         {
           "title": "Über 4.000 Warntöne am Tag: Ärger über Bahnlärm am Wörthersee wächst - 5 Minuten",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbkoxWmpDQ3ExcnhMU0dCUTdFdC1HSGRJOUZGX0hxdnQycE85c2dkWmotTlBGWGx1QWVsNUdlWUZSZVEwdnNiVjFQTGJEb2lzSUFQaklDNEYyZWpJTzdEczFnSlBaTHp3M2RiM1RnNDNvR0JNb1lHYkVraDUxYWl6TVRTLWlVdk5tLXJIVDFZWWEycnB0WElhZ1AtUlNxSEdrU0liX3VwdldHX0hUdVVTS2hPc0ZiM1ZV?oc=5",
           "source": "5 Minuten",
           "date": "9. Dec 2026"
+        },
+        {
+          "title": "Koralmbahn: Zuglärm bleibt in der Weststeiermark weiterhin Thema - Kleine Zeitung",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaEEwRTVra0hEZ0xpRk9IS0piYkIwc2FES3pYUDVGOEl0djI2cEwzWmRFVWRxVjVfanlzbHQwX2p2a1ZkTXFOSVB3S05ncDNLcWpoNDl3Ukc5eXJEa004SVVoYi1qWWs4bG51QkdQRjkxVFZQdjVILTZNZFdkbDlxQThPTEVrOEN6SnlCWXlMdUZGR2pMV2Zj?oc=5",
+          "source": "Kleine Zeitung",
+          "date": "14. Dec 2026"
         }
       ]
     },
@@ -19,8 +31,20 @@
       "label": "Österreich",
       "icon": "🇦🇹",
       "color": "#c8102e",
-      "summary": "Mehrere Wörthersee-Gemeinden, darunter Krumpendorf und Pörtschach, beschweren sich laut den Meldungen über zu hohen Bahnlärm. Die Berichte zeigen, dass die Lärmbelastung durch den Zugverkehr in der Region ein Thema ist, bei dem die Anrainer Handlungsbedarf sehen.",
+      "summary": "Die Wörthersee-Gemeinden Krumpendorf und Pörtschach beklagen sich über zunehmenden Bahnlärm und fordern Entlastung für ihre Anwohnerinnen und Anwohner. Die Meldungen verdeutlichen den anhaltenden Konflikt zwischen dem Bahnverkehr und der Lebensqualität in Kärntner Tourismus- und Wohnregionen, in dem Lärmschutzmaßnahmen eine zentrale Rolle spielen.",
       "items": [
+        {
+          "title": "Lärmschutz: SpaceX baut 20 Meter hohe Mauer rund um Gaskraftwerk - derStandard.de",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdHhtczBLUmo0UHNBQUZSakFKMHJlLWJ3SVd5bGMtLWN2ZHZLYWg1OGVta2VOZjVXUE93NTNkRGp5dWtiQ2FNb1luSjVSVDhjWUFxTjFKUWRWODVHdVpOdkVsREhKRVNrQklZREZwUjM3MEN5MEFJcmxGNVFnWUNpYm1IMTk2cVE3Umg5T19GMlZNMFZrdWdCb2tlYVZjMFJHZTdocjZsNU1zSzdMS1duNg?oc=5",
+          "source": "derStandard.de",
+          "date": "14. Dec 2026"
+        },
+        {
+          "title": "Wörthersee-Gemeinden klagen über zu viel Bahnlärm - NÖN.at - Niederösterreichische Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZHM2d3BsM0MtUFp4c1VJMmlMaTdGRkkwendITjdZTGEtWjQ5am02MWxoUFNERkFUN2g5TDF6eWhyYnM5TEpEY3lzUjZoZ0ZsdHJXOU0zcDd2SzBDYVFhN19oM2VwTk5nVWI2a2UyTzNHWUF5NWlEdUNMOGFlXzhaaG5hZUZiMk9wTzFkcjhJcGJtX0Y5YldiQUVoMGd5UmVZTE9ONHdYaUJHc3ItNHM1TnlkYzdSZHRfYnN1dVozdWY2OXM?oc=5",
+          "source": "NÖN.at - Niederösterreichische Nachrichten",
+          "date": "9. Dec 2026"
+        },
         {
           "title": "Bahnlärm Wörthersee: Krumpendorf und Pörtschach beschweren sich - austria.com",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa1VNOWpTSEVmWEFBQ000cXk4TVpqTXNpQVBrcTNNU2h4em52aC1yRHduemo2eElIOGRWTkxKc29BbmNoeEp2eGRvdUJpNVhQRTRQdHFueXVXS0Qwd1dUNXg2OFhYSDdHM2lmY3RGSThaeGstRzVVSWpseVVGanE3ZjZHLTJudzhMeWtDTldoemszQ3c5aWp3V0tzblBoNkc0UFFR?oc=5",
@@ -28,10 +52,10 @@
           "date": "9. Dec 2026"
         },
         {
-          "title": "Wörthersee-Gemeinden klagen über zu viel Bahnlärm - NÖN.at - Niederösterreichische Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZHM2d3BsM0MtUFp4c1VJMmlMaTdGRkkwendITjdZTGEtWjQ5am02MWxoUFNERkFUN2g5TDF6eWhyYnM5TEpEY3lzUjZoZ0ZsdHJXOU0zcDd2SzBDYVFhN19oM2VwTk5nVWI2a2UyTzNHWUF5NWlEdUNMOGFlXzhaaG5hZUZiMk9wTzFkcjhJcGJtX0Y5YldiQUVoMGd5UmVZTE9ONHdYaUJHc3ItNHM1TnlkYzdSZHRfYnN1dVozdWY2OXM?oc=5",
-          "source": "NÖN.at - Niederösterreichische Nachrichten",
-          "date": "9. Dec 2026"
+          "title": "Hauser: „Die verschwiegenen Gesundheitsrisiken durch KI-Zentren!“ - www.fpoe.at",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWjB1bnlxVG95bWpySzlkUHQyV1JIeXZPZ1ctVUR5Y0Q3SkpxSFFDTjhaTGFpQ1Q4Yko3QVJNcVlWTmFMYkN5allxa2lEQUI2X09RSnB5Y2cyMUJxUkd2d0J2WkdCcy1pcUg0M2tPYnVCTUIwMUpZdktFRTc0d0t3SnU4bk9nWjFSNWdsYVlXQk9mbFhVNFhFMndtdXFaNndOQVZIaTByN0RGbTZNcW15cVcyS2pId2VC?oc=5",
+          "source": "www.fpoe.at",
+          "date": "14. Dec 2026"
         }
       ]
     },
@@ -39,7 +63,7 @@
       "label": "DACH",
       "icon": "🏔️",
       "color": "#5a5a5a",
-      "summary": "Die Deutsche Umwelthilfe verklagt mehrere Städte wegen zu hohen Straßenlärms, während das Umweltbundesamt seine Lärmbilanz 2025 vorlegt und der Lärmschutz bei Flughäfen (Nachtflugdiskussion Nürnberg, Luftverkehrsgesetz-Novelle), an der Bahnstrecke Ratingen sowie bei der ICE-Neubaustrecke in Südhessen politisch weiter im Fokus steht. In der Schweiz sorgen das von der Bevölkerung befürwortete Böllerverbot sowie der trotz mehr Flügen geringere nächtliche Fluglärm am Flughafen Zürich für Aufmerksamkeit; Meldungen der DEGA liegen in dieser Auswahl nicht vor.",
+      "summary": "Die Deutsche Umwelthilfe verklagt mehrere Städte wegen zu hohen Straßenlärms, und das Umweltbundesamt hat mit der „Lärmbilanz 2025“ aktuelle Zahlen vorgelegt. Zugleich wird in Deutschland über mehr Lärmschutz an Flughäfen im Zuge der Luftverkehrsgesetz-Novelle, über Windräder trotz Anwohnerklagen und über den Lärmschutz an der Westbahn in Ratingen diskutiert. In der Schweiz verzeichnet der Flughafen Zürich weniger nächtlichen Fluglärm trotz mehr Flügen, und das Votum der Schweizer für ein Böllerverbot zeigt den Stellenwert des Lärmschutzes. Meldungen der DEGA liegen nicht vor.",
       "items": [
         {
           "title": "Wegen zu viel Straßenlärm - Umwelthilfe verklagt mehrere Städte - SWR",
@@ -66,10 +90,10 @@
           "date": "9. Dec 2026"
         },
         {
-          "title": "Flughafen Nürnberg: Fürther OB legt in Diskussion um Nachtflüge nach - \"sehr wohl möglich\" - inFranken.de",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUXVkUGpSaVpsSktEUnVyOG93VW5Pd3NHV0VBWnJBNXkxckJMM2dyZzZVMV9aR3dhZGpWdTU1LWQzQzdOa0JtRzBFcXZTUDVsUnVhcjc2dU5WSWtoaEpkRHo3dFJ5Zm5KZDg1Ry1HMldINkhRTXBVZ2F1S1lZREVRQUhlcC1nbS1RTnZnWTlNSDV1RGZzYmpncFg4MDlpdVJKXzVtd1gyUUdWN0dfeE1McThMNl92LWdlTEFfbHVHdzZmNXpJVng2cHl2dUZvMmtIQjVkb25B?oc=5",
-          "source": "inFranken.de",
-          "date": "10. Dec 2026"
+          "title": "Schon wieder zu laut? Trotz Anwohnerklagen dürfen zwei reparierte Windräder weiterlaufen - SWR",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVXg3aGN4U01OdU1fU2pWNVdueTFrV3lQMldiUVFhSHJUVWVXNlUxZFNUdFc1di00V2JmRldPM2dCNHhGdjVpemtaNkFaSzNkVjduR1llMUE5T1BSLTVYSm5mYXM4bmV6bkh4NG5MQ1k4TUMxREpka2RZUGhFX210NHZjVzlOYTZYZ2dHSEw0ZGVjMG5CZ1pZU2RVd3lTTUZWa0VxS1lVbkxwMk5Sd05md3lGaXA?oc=5",
+          "source": "SWR",
+          "date": "11. Dec 2026"
         },
         {
           "title": "Mehr Lärmschutz am Flughafen - T-Online",
@@ -82,12 +106,6 @@
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX1RkZktyenJMak9OeVZwR3BmQkZ0OGtrc1pJY2lfN1hzMlJ3NnVXUzN0c25ZZy1DeEU1Z0JrYmJEejJ6Q3otXzNXMUJmbURSTTJlLWF5a2pzOE15R3piQVZHMjIyczNoLWlhVkh3M0c2WmNuNGdMS0NpS3VqdnhqcjVCbnA0NW1KX1pkV3N4RU93UnZuTzBfay03bFA3SmNVdFpQV256cVc4NlZrcU1UN0tfVGZoVWFwX004?oc=5",
           "source": "RP Online",
           "date": "8. Dec 2026"
-        },
-        {
-          "title": "ICE-Neubaustrecke: Südhessen kämpft im Bundestag für mehr Lärmschutz - Frankfurter Rundschau",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa0wxS1pXdTd4MDhUYXFhclpKQkxUUnEwX2dLTUJfdlJGblJqZmtJUy0wbFNYbklVZ2gzUWZ0UkpXUjM0Xy1nSkZBd1N5MTRCTDJTclpQNS03SWtDU2VrOGtjbHd0SHRwTzg0M1h5QmtrLU4tLV9MSVk1U1dMUmhnLTRuTUdFN1NLMlZDSVZSQUdQelFDc2hreWhJMjJEU2NKNGF2S1gwRDZJSHhxR19KRlN5T25JdzJ5azhWUWE1enhjbUgyc01z?oc=5",
-          "source": "Frankfurter Rundschau",
-          "date": "7. Dec 2026"
         },
         {
           "title": "Luftverkehrsgesetz-Novelle: Mehr Lärmschutz am Flughafen - fvw|TravelTalk",
@@ -107,38 +125,19 @@
       "label": "Europa",
       "icon": "🇪🇺",
       "color": "#003399",
-      "summary": "The EU held its first Zero Pollution Forum in Brussels. This falls under the Zero Pollution Action Plan, which includes a goal of cutting the share of people chronically disturbed by transport noise by 30% by 2030. The European Environment Agency's pollution page is a general resource that covers noise among other pollutants, though neither headline gives specific noise policy details.",
-      "items": [
-        {
-          "title": "Pollution - European Environment Agency (EEA)",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kc3YzMGEzZDRVa0FrbjYxTGVlWGRDMVpKMmdRWlNMbTFob01jUHVyeGpUb1lMZDVNRXVfbVh6Tm9qWDE3bmdDRjN3RTlHaThEZjRKdVRpaTJ3T2ktd3JUbTFlTDY?oc=5",
-          "source": "European Environment Agency (EEA)",
-          "date": "7. Dec 2026"
-        },
-        {
-          "title": "EU Holds First Zero Pollution Forum in Brussels - Wisevoter",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVRhRElURVMydGFMcm5aRlQ4WEVhUE5zaEFKbzJHMXIwWGZnMmN3aUhfX3hoRnY3RF84YUgzTGxRTlJFZko1eWJwd1dzeExRWEhOSGNRQ0N4ZjA3ajhGREhJR180bmVZWUMzNkdaWDRZMlExYlh3bEVCTm5UM01lZl9Idw?oc=5",
-          "source": "Wisevoter",
-          "date": "8. Dec 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen gefunden.",
+      "items": []
     },
     "science": {
       "label": "Wissenschaft",
       "icon": "🔬",
       "color": "#1a6b3c",
-      "summary": "A market report indicates that the United States acoustical analysis services market is expected to undergo significant shifts through 2033. This suggests changing demand and dynamics for services such as noise, vibration and sound assessment, although the headline alone gives no specific drivers or figures.",
+      "summary": "No relevant news found.",
       "items": [
         {
           "title": "Inspired by Nature, Engineered for Protection: OSU research improves multifunctional materials - news.okstate.edu",
           "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMXVNSzFUaFNDYkNyYlZOV1RGQ0tlQTF2X29yUHlBU01qOFozaGNkY3k4RXVxbXc2U1NhNlNyaWVPQ1NLZUhoQm9uT2xFQTBwbFh4QTBfanJWNzEtZ2w1Skp5bXZ4MGM1cjF1WXZPTXV2VkR1a0c0ZmtTY3I3ek9yd3lLUFZob09HOU5sWFdMdGJfaEIyWkc3c2VwUFlEMVlhYXNrd3hMU1VhRTMzRXlCU21XNU9xQlBZLWpKNXRUWklGQUhGaktRdG1iaFB3d0dYLW1xbjhYV245VkhncG1lZFRLRFdHamlmZFlhS1RUZ1puUWNQdVgyb3FpY3I?oc=5",
           "source": "news.okstate.edu",
-          "date": "7. Dec 2026"
-        },
-        {
-          "title": "United States Acoustical Analysis Services Market Shifts Will Be Significantly Impacted 2033 - openPR.com",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHVwX1NXaWQxRUUycXNBZ25lV2M0cTBKd3ZiaVhZS0Z0Z3ZqeG4tWW4zMUwtckxEN1BpbFZJU0dKTmpWaFZ5YnRLUW5ramZPVzdXSk00aURXYmJsSGlfWS1SREZ4cG45bjZ2NWdTZWpYQ1BjdnFWSmUxM3lhdEFNTksyRXlmVmVtZ0hDUVZDQ2pzRjZ4Y28tOV9kc0ZFUQ?oc=5",
-          "source": "openPR.com",
           "date": "7. Dec 2026"
         }
       ]
