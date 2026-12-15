@@ -1,11 +1,11 @@
 {
-  "generated": "14. December 2026, 19:55 UTC",
+  "generated": "15. December 2026, 23:42 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
       "icon": "🏞️",
       "color": "#1a5c38",
-      "summary": "Relevant für die Steiermark ist ausschließlich die Meldung der Kleinen Zeitung, wonach der Zuglärm der Koralmbahn in der Weststeiermark weiterhin ein Thema bleibt und die Anrainer offenbar nach wie vor mit Lärmbelastungen konfrontiert sind. Die übrigen Meldungen betreffen Kärnten (Wörthersee-Bahnlärm, Ohrstöpsel-Startup) und haben keinen direkten Bezug zu Graz oder der Steiermark.",
+      "summary": "Die Koralmbahn bleibt laut Kleine Zeitung in der Weststeiermark ein Lärmthema, da der Zuglärm weiterhin die Anrainer beschäftigt. Die übrigen Meldungen betreffen Kärnten (Wörthersee, Ohrstöpsel-Start-up) und haben keinen Bezug zur Steiermark oder zu Graz.",
       "items": [
         {
           "title": "Laute Nachbarn und schlaflose Nächte: Junger Kärntner startet mit Ohrstöpsel durch - 5 Minuten",
@@ -31,7 +31,7 @@
       "label": "Österreich",
       "icon": "🇦🇹",
       "color": "#c8102e",
-      "summary": "Die Wörthersee-Gemeinden Krumpendorf und Pörtschach beklagen sich über zunehmenden Bahnlärm und fordern Entlastung für ihre Anwohnerinnen und Anwohner. Die Meldungen verdeutlichen den anhaltenden Konflikt zwischen dem Bahnverkehr und der Lebensqualität in Kärntner Tourismus- und Wohnregionen, in dem Lärmschutzmaßnahmen eine zentrale Rolle spielen.",
+      "summary": "Die Wörthersee-Gemeinden, darunter Krumpendorf und Pörtschach, beschweren sich über zu starken Bahnlärm und fordern Entlastung für die Anwohner. In Oberndorf bei Salzburg soll ein Millionen-Batteriespeicher mit einem modular aufgebauten, begrünten Lärmschutz ausgestattet werden, der nach dem Baukastenprinzip funktioniert.",
       "items": [
         {
           "title": "Lärmschutz: SpaceX baut 20 Meter hohe Mauer rund um Gaskraftwerk - derStandard.de",
@@ -56,6 +56,12 @@
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWjB1bnlxVG95bWpySzlkUHQyV1JIeXZPZ1ctVUR5Y0Q3SkpxSFFDTjhaTGFpQ1Q4Yko3QVJNcVlWTmFMYkN5allxa2lEQUI2X09RSnB5Y2cyMUJxUkd2d0J2WkdCcy1pcUg0M2tPYnVCTUIwMUpZdktFRTc0d0t3SnU4bk9nWjFSNWdsYVlXQk9mbFhVNFhFMndtdXFaNndOQVZIaTByN0RGbTZNcW15cVcyS2pId2VC?oc=5",
           "source": "www.fpoe.at",
           "date": "14. Dec 2026"
+        },
+        {
+          "title": "Grüner Lärmschutz für Millionen-Batteriespeicher in Oberndorf: „Das funktioniert im Prinzip wie bei Lego“ - Salzburger Nachrichten",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSXlpd2ZZWjYxWFJIeVdudXhHVE4xdExKY2V2X2hJM0NnNE9qRGJTelg0Nl9oakdTVThGcW5DLTZnNE1mZzZGOHRKTTlWUDBFSmxVZ1E2NGY1NkptM19NQUlhTUo3cG9ZZ0I0ellrcGJpbjRQeGplUmdRMThORUZ0bkQ5TFNUclZlcXowU214dkt2YjNZdGVrWlVMRFN3ZVhuMWVTNFJTSllvN2RLQ1A2b1NCVmpfXzJSMFJJczYxSXpuaWpDLXVYLThaV2Q1ME1ncXpoMmJ0QXg1d2VvZUZJODRwMGJRRU5DU1E?oc=5",
+          "source": "Salzburger Nachrichten",
+          "date": "15. Dec 2026"
         }
       ]
     },
@@ -63,14 +69,8 @@
       "label": "DACH",
       "icon": "🏔️",
       "color": "#5a5a5a",
-      "summary": "Die Deutsche Umwelthilfe verklagt mehrere Städte wegen zu hohen Straßenlärms, und das Umweltbundesamt hat mit der „Lärmbilanz 2025“ aktuelle Zahlen vorgelegt. Zugleich wird in Deutschland über mehr Lärmschutz an Flughäfen im Zuge der Luftverkehrsgesetz-Novelle, über Windräder trotz Anwohnerklagen und über den Lärmschutz an der Westbahn in Ratingen diskutiert. In der Schweiz verzeichnet der Flughafen Zürich weniger nächtlichen Fluglärm trotz mehr Flügen, und das Votum der Schweizer für ein Böllerverbot zeigt den Stellenwert des Lärmschutzes. Meldungen der DEGA liegen nicht vor.",
+      "summary": "In Deutschland rückt der Fluglärmschutz in den Fokus: Das Umweltbundesamt hat seine Lärmbilanz 2025 vorgelegt, die Luftverkehrsgesetz-Novelle soll den Lärmschutz an Flughäfen verbessern, und Verstöße gegen Lärmschutzbestimmungen im Flugverkehr werden mit hohen Geldstrafen geahndet. In der Schweiz verzeichnet der Flughafen Zürich trotz mehr Flügen weniger nächtlichen Fluglärm, und eine Abstimmung zugunsten eines Böllerverbots zeigt die wachsende Sensibilität für Lärm, während Meldungen der DEGA in den Titeln nicht vorkommen.",
       "items": [
-        {
-          "title": "Wegen zu viel Straßenlärm - Umwelthilfe verklagt mehrere Städte - SWR",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS2I4N0puOHkxUW0waWxtckR4MVJrdUU5enlwNEpQcFB2WVRZbmN4WnQ0TnN1U216SmZuNVhCWVlNeThFXzFRT2oxWTYtRVNUamdSaFAxM1FWVGhmWWhrX1Jhbmh4VThEWm1wOTh2dWFndEFBeTRSbmlhemJlWWs3bUxXaU9hcnZXNjhtZDJ1TG9VQ1dnWEVwMGF5RE5HYjlHQkk3N0p3cGdvcV9DaEprMWdHTXZUM0lNN1NiY1JvZFc?oc=5",
-          "source": "SWR",
-          "date": "11. Dec 2026"
-        },
         {
           "title": "Deutschland verhängt hohe Geldstrafen für Flüge, die gegen Lärmschutzbestimmungen verstoßen. - Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yUTl5UUtNS0xtVlBHUUJrcndLS2dqeV9uMEZZYkx1Ul85YkZQYy1NVC1aSXg2VmRaZm9RUmRGeWlhUURUWWhCWjdTc01MM2ptdFVBMEVYd1lxM01kM0JtOV9maTV2RHlHTEN1LU5nVWV5Y01VYThwcVRUcWF0cVE?oc=5",
@@ -90,22 +90,10 @@
           "date": "9. Dec 2026"
         },
         {
-          "title": "Schon wieder zu laut? Trotz Anwohnerklagen dürfen zwei reparierte Windräder weiterlaufen - SWR",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVXg3aGN4U01OdU1fU2pWNVdueTFrV3lQMldiUVFhSHJUVWVXNlUxZFNUdFc1di00V2JmRldPM2dCNHhGdjVpemtaNkFaSzNkVjduR1llMUE5T1BSLTVYSm5mYXM4bmV6bkh4NG5MQ1k4TUMxREpka2RZUGhFX210NHZjVzlOYTZYZ2dHSEw0ZGVjMG5CZ1pZU2RVd3lTTUZWa0VxS1lVbkxwMk5Sd05md3lGaXA?oc=5",
-          "source": "SWR",
-          "date": "11. Dec 2026"
-        },
-        {
           "title": "Mehr Lärmschutz am Flughafen - T-Online",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSmg1YjR1RllPWUxkamRGZ0pXNVBGd3dEbTFGUl9BeE4zMG1OSjA2azhrQ3g1eTFINnB1QVlHX0R4NTh2d1B6dGdfTnpmM3NWa1l0ZkZKWllQLTBXZGdCZ2xPUkRPVU9INmRWUHdZYVFHRGRGU0FFdC1jMXE4b2h0djIxQVFuQkwxY3J1cVRSRGhfS0FfTktCMnhR?oc=5",
           "source": "T-Online",
           "date": "10. Dec 2026"
-        },
-        {
-          "title": "Politik in Ratingen: SPD fordert Klarheit über Lärmschutz an der Westbahn - RP Online",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX1RkZktyenJMak9OeVZwR3BmQkZ0OGtrc1pJY2lfN1hzMlJ3NnVXUzN0c25ZZy1DeEU1Z0JrYmJEejJ6Q3otXzNXMUJmbURSTTJlLWF5a2pzOE15R3piQVZHMjIyczNoLWlhVkh3M0c2WmNuNGdMS0NpS3VqdnhqcjVCbnA0NW1KX1pkV3N4RU93UnZuTzBfay03bFA3SmNVdFpQV256cVc4NlZrcU1UN0tfVGZoVWFwX004?oc=5",
-          "source": "RP Online",
-          "date": "8. Dec 2026"
         },
         {
           "title": "Luftverkehrsgesetz-Novelle: Mehr Lärmschutz am Flughafen - fvw|TravelTalk",
@@ -125,20 +113,33 @@
       "label": "Europa",
       "icon": "🇪🇺",
       "color": "#003399",
-      "summary": "Keine aktuellen Meldungen gefunden.",
-      "items": []
+      "summary": "A long-running dispute over aircraft noise at Amsterdam Schiphol, involving local residents, airlines and the Dutch government, has now reached the appeal court. The case shows how legal challenges are shaping European airport noise regulation and the limits placed on flight operations.",
+      "items": [
+        {
+          "title": "Schiphol Aircraft Noise Dispute: How a Long-Running Battle Between Residents, Airlines and the Dutch Government Reached the Appeal Court - FL360aero",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONmw4WW5fMDc5ZUI0Z0w1a3F6UmJiWUhqODRHTVBkbHVSYm9saGF2VDJWTWoyd2JOSURfUWdQbXpOUjRTckd3RWNoOTFCSUZVNFRsRWk4T2dnRV9sNVNzeGJqXzMxcFFwRVFhMEVYN2QxN1FKcEViLTdZbXhzMzFxSlFNNUFnaVlkdnhkMndnb1NfSDA0VkpsVV9kRWVJc2k2aFlmb0ZiTWVqM0NRRi1Gd1lwU3NjTGRhVy1LZ2VFSzA0OFdZWWVOVWZ0dmxHejRpZDRnMV9iR0VYdlN1Q1dfWXpqNHA1U1k5RUZ5MHdRVFJPSFl6Ylc5SHB4cVo?oc=5",
+          "source": "FL360aero",
+          "date": "14. Dec 2026"
+        },
+        {
+          "title": "Please be quiet - L'Unione Sarda",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNWVJpQW54ZnhjQ2RqdkktbURLYkszbER6OFRjUDRiUzg2MW9LcEN3QVRkRU50X1cyWkpKeEk0UnBXM1E0dFZlM2ZwdTBVLTlwWUdXeTJ6MW56TWF0dXRCUExFUUHSAWxBVV95cUxQM3N6OU1Gd3ZHTElYSXF5bzBDX096ZUhMNXZPRUVmUHJjTGdPWUZjSVVURHN1R2JaM2x2bkpUcDVoeFlTV2M2bkZoMDRTWmtvS1g3MUkzcm9XTkR2M2d0SDBXZG9ENldLVmlsM3g?oc=5",
+          "source": "L'Unione Sarda",
+          "date": "15. Dec 2026"
+        }
+      ]
     },
     "science": {
       "label": "Wissenschaft",
       "icon": "🔬",
       "color": "#1a6b3c",
-      "summary": "No relevant news found.",
+      "summary": "The only headline provided points to a projected growth in the highway noise barrier market, indicating rising demand for roadway noise mitigation solutions. Because the title is truncated and offers no details on technologies, materials, or acoustic performance, the information it conveys is limited.",
       "items": [
         {
-          "title": "Inspired by Nature, Engineered for Protection: OSU research improves multifunctional materials - news.okstate.edu",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMXVNSzFUaFNDYkNyYlZOV1RGQ0tlQTF2X29yUHlBU01qOFozaGNkY3k4RXVxbXc2U1NhNlNyaWVPQ1NLZUhoQm9uT2xFQTBwbFh4QTBfanJWNzEtZ2w1Skp5bXZ4MGM1cjF1WXZPTXV2VkR1a0c0ZmtTY3I3ek9yd3lLUFZob09HOU5sWFdMdGJfaEIyWkc3c2VwUFlEMVlhYXNrd3hMU1VhRTMzRXlCU21XNU9xQlBZLWpKNXRUWklGQUhGaktRdG1iaFB3d0dYLW1xbjhYV245VkhncG1lZFRLRFdHamlmZFlhS1RUZ1puUWNQdVgyb3FpY3I?oc=5",
-          "source": "news.okstate.edu",
-          "date": "7. Dec 2026"
+          "title": "Highway Noise Barrier Market Poised for Growth Amid - openPR.com",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdmxqM0l6eXNHdUtWMVV1Ul8yWmd2ZjlPTlp6ZENxWnhGY21lUDZFRi0yajV3OVVmZHVDRlRWX01YOEpoZVpXd09qeGF4aDhMMVlzZzhmOFpmdm9vRzd0YjRXTTVXYWJFU3ltQ3VuR1ZyMmdMcG4ta1hqMmJSbUR6UnlxQjVSMnNsVXBGdkhRSzY?oc=5",
+          "source": "openPR.com",
+          "date": "15. Dec 2026"
         }
       ]
     },
