@@ -1,18 +1,12 @@
 {
-  "generated": "15. December 2026, 23:42 UTC",
+  "generated": "16. December 2026, 14:46 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
       "icon": "🏞️",
       "color": "#1a5c38",
-      "summary": "Die Koralmbahn bleibt laut Kleine Zeitung in der Weststeiermark ein Lärmthema, da der Zuglärm weiterhin die Anrainer beschäftigt. Die übrigen Meldungen betreffen Kärnten (Wörthersee, Ohrstöpsel-Start-up) und haben keinen Bezug zur Steiermark oder zu Graz.",
+      "summary": "Die Koralmbahn sorgt in der Weststeiermark weiterhin für Diskussionen über Zuglärm, wodurch der Lärmschutz für Anrainer in der Region ein zentrales Thema bleibt. Die Meldung über den Bahnlärm am Wörthersee in Kärnten liegt außerhalb der Steiermark, zeigt aber, dass Bahnlärm auch in Nachbarregionen zunehmend für Unmut sorgt.",
       "items": [
-        {
-          "title": "Laute Nachbarn und schlaflose Nächte: Junger Kärntner startet mit Ohrstöpsel durch - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYWRNd19DTW40TTZ1MVRTS1V0SVgzdlltMHVBU0tvQ1h1RFZCT1dMNlJjX0R0MlRYbmhPVmhUbUVxS2JvZnJmRlRhVU4zcDZmOEhNWnNtYTNXSk5OVS03bUtwbkt3bDVDQzhsZ2FVblJiMjR3MUpmSTQzU09zOS1FYnFQSzhDdU45RVNfdnZYT1YwOE8zVmpTYjljOFVoYUZVT1ZnRG5taFQ2OFpoRllpbUIxQWdGV3RCaXEwUklqMl9KRlN6dktQZ1dn?oc=5",
-          "source": "5 Minuten",
-          "date": "12. Dec 2026"
-        },
         {
           "title": "Über 4.000 Warntöne am Tag: Ärger über Bahnlärm am Wörthersee wächst - 5 Minuten",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbkoxWmpDQ3ExcnhMU0dCUTdFdC1HSGRJOUZGX0hxdnQycE85c2dkWmotTlBGWGx1QWVsNUdlWUZSZVEwdnNiVjFQTGJEb2lzSUFQaklDNEYyZWpJTzdEczFnSlBaTHp3M2RiM1RnNDNvR0JNb1lHYkVraDUxYWl6TVRTLWlVdk5tLXJIVDFZWWEycnB0WElhZ1AtUlNxSEdrU0liX3VwdldHX0hUdVVTS2hPc0ZiM1ZV?oc=5",
@@ -31,19 +25,13 @@
       "label": "Österreich",
       "icon": "🇦🇹",
       "color": "#c8102e",
-      "summary": "Die Wörthersee-Gemeinden, darunter Krumpendorf und Pörtschach, beschweren sich über zu starken Bahnlärm und fordern Entlastung für die Anwohner. In Oberndorf bei Salzburg soll ein Millionen-Batteriespeicher mit einem modular aufgebauten, begrünten Lärmschutz ausgestattet werden, der nach dem Baukastenprinzip funktioniert.",
+      "summary": "In Kärnten beschweren sich die Gemeinden Krumpendorf und Pörtschach am Wörthersee über den Bahnlärm. In Oberndorf (Salzburg) soll ein begrünter, modular aufgebauter Lärmschutz den Millionen-Batteriespeicher abschirmen.",
       "items": [
         {
           "title": "Lärmschutz: SpaceX baut 20 Meter hohe Mauer rund um Gaskraftwerk - derStandard.de",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdHhtczBLUmo0UHNBQUZSakFKMHJlLWJ3SVd5bGMtLWN2ZHZLYWg1OGVta2VOZjVXUE93NTNkRGp5dWtiQ2FNb1luSjVSVDhjWUFxTjFKUWRWODVHdVpOdkVsREhKRVNrQklZREZwUjM3MEN5MEFJcmxGNVFnWUNpYm1IMTk2cVE3Umg5T19GMlZNMFZrdWdCb2tlYVZjMFJHZTdocjZsNU1zSzdMS1duNg?oc=5",
           "source": "derStandard.de",
           "date": "14. Dec 2026"
-        },
-        {
-          "title": "Wörthersee-Gemeinden klagen über zu viel Bahnlärm - NÖN.at - Niederösterreichische Nachrichten",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZHM2d3BsM0MtUFp4c1VJMmlMaTdGRkkwendITjdZTGEtWjQ5am02MWxoUFNERkFUN2g5TDF6eWhyYnM5TEpEY3lzUjZoZ0ZsdHJXOU0zcDd2SzBDYVFhN19oM2VwTk5nVWI2a2UyTzNHWUF5NWlEdUNMOGFlXzhaaG5hZUZiMk9wTzFkcjhJcGJtX0Y5YldiQUVoMGd5UmVZTE9ONHdYaUJHc3ItNHM1TnlkYzdSZHRfYnN1dVozdWY2OXM?oc=5",
-          "source": "NÖN.at - Niederösterreichische Nachrichten",
-          "date": "9. Dec 2026"
         },
         {
           "title": "Bahnlärm Wörthersee: Krumpendorf und Pörtschach beschweren sich - austria.com",
@@ -69,7 +57,7 @@
       "label": "DACH",
       "icon": "🏔️",
       "color": "#5a5a5a",
-      "summary": "In Deutschland rückt der Fluglärmschutz in den Fokus: Das Umweltbundesamt hat seine Lärmbilanz 2025 vorgelegt, die Luftverkehrsgesetz-Novelle soll den Lärmschutz an Flughäfen verbessern, und Verstöße gegen Lärmschutzbestimmungen im Flugverkehr werden mit hohen Geldstrafen geahndet. In der Schweiz verzeichnet der Flughafen Zürich trotz mehr Flügen weniger nächtlichen Fluglärm, und eine Abstimmung zugunsten eines Böllerverbots zeigt die wachsende Sensibilität für Lärm, während Meldungen der DEGA in den Titeln nicht vorkommen.",
+      "summary": "In Deutschland zeigen das Umweltbundesamt mit der „Lärmbilanz 2025“ sowie die Novelle des Luftverkehrsgesetzes, die mehr Lärmschutz an Flughäfen und höhere Bußgelder für Nachtflugverstöße von Airlines vorsieht, eine Verschärfung beim Schutz vor Verkehrslärm. In der Schweiz stimmte die Bevölkerung für ein Böllerverbot, das Tierschutz und Lärmminderung stärkt, und am Flughafen Zürich nahm der nächtliche Fluglärm trotz mehr Flügen ab; Meldungen der DEGA liegen derzeit nicht vor.",
       "items": [
         {
           "title": "Deutschland verhängt hohe Geldstrafen für Flüge, die gegen Lärmschutzbestimmungen verstoßen. - Vietnam.vn",
@@ -102,6 +90,12 @@
           "date": "11. Dec 2026"
         },
         {
+          "title": "Politik & Gesellschaft - Nachtflug-Bußgelder für Airlines, Lärmschutz in Novelle, Krieg und Spritkosten belasten - airliners.de",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeHpsWVhOZFhyb3p2Z1Mwa190bDhaSEloYnlueG5IU3Z3ZzhzQ3VLaVVkTndsZ3VTNHo0b3dTT3RjWEdHMWxIODlpaEpwM0ZwWjZLOWN6dks4cC1DREctVzhrZHY0a0ZXWmxvRVpKVUNrSEpzSVFfSDRNWnFRb3Rxdm8zaVVXQ01abDFtZU9iNWJ6ckdkT3dmaVFFaWJBRXhKdEtRR0hUQ2R2aTI4WmhVWnVqUmJ2b1hTVkNFemJ1QnRCcHBsV2JV?oc=5",
+          "source": "airliners.de",
+          "date": "16. Dec 2026"
+        },
+        {
           "title": "Flughafen Zürich: Weniger nächtlicher Fluglärm trotz mehr Flügen - imTicker",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOURpV3lOTkZyR1BLVGUwLVFWeGdFc2dXUHdiV1NiMkNZR1J4T1VJX2dMYVphVVowcGsyb2ZoVkZVWDl2LUl2enJfREp6dmpjbDY2bFBwVi03Z1NjWExyTkxxTS1DM2VmbGc0a0NrbW55TVIzTTl3NnlobTZYRzZyc0JyQXpFVkdGY2JPTnFGSUcyQQ?oc=5",
           "source": "imTicker",
@@ -113,14 +107,8 @@
       "label": "Europa",
       "icon": "🇪🇺",
       "color": "#003399",
-      "summary": "A long-running dispute over aircraft noise at Amsterdam Schiphol, involving local residents, airlines and the Dutch government, has now reached the appeal court. The case shows how legal challenges are shaping European airport noise regulation and the limits placed on flight operations.",
+      "summary": "No relevant news found.",
       "items": [
-        {
-          "title": "Schiphol Aircraft Noise Dispute: How a Long-Running Battle Between Residents, Airlines and the Dutch Government Reached the Appeal Court - FL360aero",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONmw4WW5fMDc5ZUI0Z0w1a3F6UmJiWUhqODRHTVBkbHVSYm9saGF2VDJWTWoyd2JOSURfUWdQbXpOUjRTckd3RWNoOTFCSUZVNFRsRWk4T2dnRV9sNVNzeGJqXzMxcFFwRVFhMEVYN2QxN1FKcEViLTdZbXhzMzFxSlFNNUFnaVlkdnhkMndnb1NfSDA0VkpsVV9kRWVJc2k2aFlmb0ZiTWVqM0NRRi1Gd1lwU3NjTGRhVy1LZ2VFSzA0OFdZWWVOVWZ0dmxHejRpZDRnMV9iR0VYdlN1Q1dfWXpqNHA1U1k5RUZ5MHdRVFJPSFl6Ylc5SHB4cVo?oc=5",
-          "source": "FL360aero",
-          "date": "14. Dec 2026"
-        },
         {
           "title": "Please be quiet - L'Unione Sarda",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNWVJpQW54ZnhjQ2RqdkktbURLYkszbER6OFRjUDRiUzg2MW9LcEN3QVRkRU50X1cyWkpKeEk0UnBXM1E0dFZlM2ZwdTBVLTlwWUdXeTJ6MW56TWF0dXRCUExFUUHSAWxBVV95cUxQM3N6OU1Gd3ZHTElYSXF5bzBDX096ZUhMNXZPRUVmUHJjTGdPWUZjSVVURHN1R2JaM2x2bkpUcDVoeFlTV2M2bkZoMDRTWmtvS1g3MUkzcm9XTkR2M2d0SDBXZG9ENldLVmlsM3g?oc=5",
@@ -133,7 +121,7 @@
       "label": "Wissenschaft",
       "icon": "🔬",
       "color": "#1a6b3c",
-      "summary": "The only headline provided points to a projected growth in the highway noise barrier market, indicating rising demand for roadway noise mitigation solutions. Because the title is truncated and offers no details on technologies, materials, or acoustic performance, the information it conveys is limited.",
+      "summary": "Only one headline was provided, and it concerns the highway noise barrier market, which is relevant to acoustics because such barriers are a primary tool for mitigating traffic noise. It suggests the market is poised for growth, pointing to rising demand for noise-control infrastructure, though the truncated title gives no detail on the drivers behind that growth.",
       "items": [
         {
           "title": "Highway Noise Barrier Market Poised for Growth Amid - openPR.com",
@@ -147,15 +135,8 @@
       "label": "Bauakustik",
       "icon": "🏗️",
       "color": "#7b4f12",
-      "summary": "Keine relevanten Meldungen gefunden.",
-      "items": [
-        {
-          "title": "Neue Lüftungsgeräte - buildingtimes.at",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55ZUdUdkNralRHVVBxZGw5bnMyWkdIOE4wLW1FbVdfVjFCbjdlb0Q5VjlZV2xyUUk3cC1zR0JlVXNybWR1eUFSYnNZODBhcXJBbE5XMk9QRWlKdW5kVmllQWpGTHhkeHZUdENlN1ZR?oc=5",
-          "source": "buildingtimes.at",
-          "date": "9. Dec 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen gefunden.",
+      "items": []
     },
     "oal": {
       "label": "ÖAL",
