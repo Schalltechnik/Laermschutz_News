@@ -1,11 +1,11 @@
 {
-  "generated": "20. December 2026, 09:41 UTC",
+  "generated": "21. December 2026, 11:04 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
       "icon": "🏞️",
       "color": "#1a5c38",
-      "summary": "Der Zuglärm der Koralmbahn bleibt in der Weststeiermark ein anhaltendes Thema, da sich Anrainerinnen und Anrainer weiterhin um die Lärmbelastung durch den Bahnverkehr sorgen. Damit rückt die Frage nach wirksamen Lärmschutzmaßnahmen entlang der Strecke in der Region weiter in den Fokus.",
+      "summary": "Der Zuglärm der Koralmbahn bleibt in der Weststeiermark ein anhaltendes Thema, wie die Kleine Zeitung berichtet. Für betroffene Anrainer geht es dabei weiterhin um die Frage, ob die bestehenden Lärmschutzmaßnahmen entlang der Strecke ausreichen.",
       "items": [
         {
           "title": "Koralmbahn: Zuglärm bleibt in der Weststeiermark weiterhin Thema - Kleine Zeitung",
@@ -19,7 +19,7 @@
       "label": "Österreich",
       "icon": "🇦🇹",
       "color": "#c8102e",
-      "summary": "Mehrere österreichische Gemeinden verbieten oder beschränken zu Silvester zunehmend Böller, um Lärmbelastung für Menschen und Tiere zu verringern. In Oberndorf (Salzburg) soll ein begrüntes, modular aufgebautes Lärmschutzsystem den geplanten Millionen-Batteriespeicher abschirmen, während die Meldung über die 20 Meter hohe Mauer um ein SpaceX-Gaskraftwerk keinen Österreichbezug hat.",
+      "summary": "Mehrere österreichische Gemeinden verbieten oder beschränken zunehmend das Silvesterböllern, um Lärmbelastung zu verringern. In Oberndorf (Salzburg) wird für einen Millionen-Batteriespeicher ein modularer, begrünter Lärmschutz errichtet, der nach einem Baukastenprinzip funktioniert.",
       "items": [
         {
           "title": "Lärmschutz: SpaceX baut 20 Meter hohe Mauer rund um Gaskraftwerk - derStandard.de",
@@ -52,13 +52,19 @@
       "label": "Europa",
       "icon": "🇪🇺",
       "color": "#003399",
-      "summary": "The European Environment Agency has published an indicator assessing how much of Europe's population is exposed to environmental noise. It serves as a monitoring tool for policymakers, supporting tracking of progress under the EU's Environmental Noise Directive framework and wider noise-reduction goals such as those in the Zero Pollution agenda.",
+      "summary": "The European Environment Agency has published an indicator on the exposure of Europe's population to environmental noise, a key reference for monitoring progress under EU noise policy such as the Environmental Noise Directive and the Zero Pollution Action Plan. The second headline, on the history of the double bass, is unrelated to noise control policy and was disregarded.",
       "items": [
         {
           "title": "Exposure of Europe’s population to environmental noise | Indicators - European Environment Agency (EEA)",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkVqVUp0OTU5b3g5ZWQxQnJoekR3VEp4R2h6a2xULVh6RGQ4eEpPUDBCOW51eklDSUhCUWZnSXdWWHRHd1lJcHR1NXd1emFyUXk3T2g1UjUzS3NZaWJ3aGxCbjR3OTBYQjZKUlh2QWx6UEhzVW5sYjBnVGRHR2ZmWmhrR3BkaTVtRC1iNDFiazQ?oc=5",
           "source": "European Environment Agency (EEA)",
           "date": "14. Dec 2026"
+        },
+        {
+          "title": "Who Invented the Double Bass? - Britannica",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OQThjSG13LXpzSHlqcVJxS083U0xMU29XcTdST1V1R2lDcy1YaHF0dzVyVW55QUc3d0ZkWXU1ck40X2ZCdlBhMGRaT3NpYWoySl9hXzlNdHR5TzJKMm0yS1NZT09IUnB4SndnYVZn?oc=5",
+          "source": "Britannica",
+          "date": "19. Dec 2026"
         }
       ]
     },
