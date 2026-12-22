@@ -1,31 +1,24 @@
 {
-  "generated": "21. December 2026, 11:04 UTC",
+  "generated": "22. December 2026, 10:40 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
       "icon": "🏞️",
       "color": "#1a5c38",
-      "summary": "Der Zuglärm der Koralmbahn bleibt in der Weststeiermark ein anhaltendes Thema, wie die Kleine Zeitung berichtet. Für betroffene Anrainer geht es dabei weiterhin um die Frage, ob die bestehenden Lärmschutzmaßnahmen entlang der Strecke ausreichen.",
-      "items": [
-        {
-          "title": "Koralmbahn: Zuglärm bleibt in der Weststeiermark weiterhin Thema - Kleine Zeitung",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaEEwRTVra0hEZ0xpRk9IS0piYkIwc2FES3pYUDVGOEl0djI2cEwzWmRFVWRxVjVfanlzbHQwX2p2a1ZkTXFOSVB3S05ncDNLcWpoNDl3Ukc5eXJEa004SVVoYi1qWWs4bG51QkdQRjkxVFZQdjVILTZNZFdkbDlxQThPTEVrOEN6SnlCWXlMdUZGR2pMV2Zj?oc=5",
-          "source": "Kleine Zeitung",
-          "date": "14. Dec 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen gefunden.",
+      "items": []
     },
     "austria": {
       "label": "Österreich",
       "icon": "🇦🇹",
       "color": "#c8102e",
-      "summary": "Mehrere österreichische Gemeinden verbieten oder beschränken zunehmend das Silvesterböllern, um Lärmbelastung zu verringern. In Oberndorf (Salzburg) wird für einen Millionen-Batteriespeicher ein modularer, begrünter Lärmschutz errichtet, der nach einem Baukastenprinzip funktioniert.",
+      "summary": "Ein Wirt in Österreich muss künftig sein Schnitzel leiser klopfen, nachdem ein Streit um Küchenlärm eskaliert ist. Zudem verbieten immer mehr Gemeinden Silvesterböller, und in Oberndorf soll ein grüner Lärmschutz, der nach einem Baukastenprinzip wie bei Lego funktioniert, den Lärm eines Millionen-Batteriespeichers eindämmen.",
       "items": [
         {
-          "title": "Lärmschutz: SpaceX baut 20 Meter hohe Mauer rund um Gaskraftwerk - derStandard.de",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdHhtczBLUmo0UHNBQUZSakFKMHJlLWJ3SVd5bGMtLWN2ZHZLYWg1OGVta2VOZjVXUE93NTNkRGp5dWtiQ2FNb1luSjVSVDhjWUFxTjFKUWRWODVHdVpOdkVsREhKRVNrQklZREZwUjM3MEN5MEFJcmxGNVFnWUNpYm1IMTk2cVE3Umg5T19GMlZNMFZrdWdCb2tlYVZjMFJHZTdocjZsNU1zSzdMS1duNg?oc=5",
-          "source": "derStandard.de",
-          "date": "14. Dec 2026"
+          "title": "Kurioser Streit: Österreichischer Wirt muss Schnitzel künftig leiser klopfen - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWWp1UUR6OWJPMDdrYzNSWXpoTmhlQUZBRDhlR1VaZ0ZBWjk3ZkdHUTIweG93V2I4eWVLSkJ2NXRpUktjaTdGTjI1Skp4cGU2MDItT3lZa1lKQTl1TmlIa0J0cG1FaXo1YmVma0NqQUxicXpRRUFKSjQ5eVl4YS1QcTMwM2NJQjBiRko4azRrTlFQcEt2eV90b0kzODF6bGdFbmhXNWVMN214NkFLMklwenE1OEVIV0QzMWVKUl9kOFJVdw?oc=5",
+          "source": "5 Minuten",
+          "date": "22. Dec 2026"
         },
         {
           "title": "Böller zu Silvester: Warum immer mehr Gemeinden Nein sagen - KOMMUNAL",
@@ -52,13 +45,13 @@
       "label": "Europa",
       "icon": "🇪🇺",
       "color": "#003399",
-      "summary": "The European Environment Agency has published an indicator on the exposure of Europe's population to environmental noise, a key reference for monitoring progress under EU noise policy such as the Environmental Noise Directive and the Zero Pollution Action Plan. The second headline, on the history of the double bass, is unrelated to noise control policy and was disregarded.",
+      "summary": "No relevant news found.",
       "items": [
         {
-          "title": "Exposure of Europe’s population to environmental noise | Indicators - European Environment Agency (EEA)",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkVqVUp0OTU5b3g5ZWQxQnJoekR3VEp4R2h6a2xULVh6RGQ4eEpPUDBCOW51eklDSUhCUWZnSXdWWHRHd1lJcHR1NXd1emFyUXk3T2g1UjUzS3NZaWJ3aGxCbjR3OTBYQjZKUlh2QWx6UEhzVW5sYjBnVGRHR2ZmWmhrR3BkaTVtRC1iNDFiazQ?oc=5",
-          "source": "European Environment Agency (EEA)",
-          "date": "14. Dec 2026"
+          "title": "Please be quiet - L'Unione Sarda",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNWVJpQW54ZnhjQ2RqdkktbURLYkszbER6OFRjUDRiUzg2MW9LcEN3QVRkRU50X1cyWkpKeEk0UnBXM1E0dFZlM2ZwdTBVLTlwWUdXeTJ6MW56TWF0dXRCUExFUUHSAWxBVV95cUxQM3N6OU1Gd3ZHTElYSXF5bzBDX096ZUhMNXZPRUVmUHJjTGdPWUZjSVVURHN1R2JaM2x2bkpUcDVoeFlTV2M2bkZoMDRTWmtvS1g3MUkzcm9XTkR2M2d0SDBXZG9ENldLVmlsM3g?oc=5",
+          "source": "L'Unione Sarda",
+          "date": "15. Dec 2026"
         },
         {
           "title": "Who Invented the Double Bass? - Britannica",
