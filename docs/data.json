@@ -1,5 +1,5 @@
 {
-  "generated": "23. December 2026, 10:44 UTC",
+  "generated": "24. December 2026, 10:50 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
@@ -12,19 +12,19 @@
       "label": "Österreich",
       "icon": "🇦🇹",
       "color": "#c8102e",
-      "summary": "Ein österreichischer Wirt muss nach einem kuriosen Nachbarschaftsstreit künftig leiser Schnitzel klopfen, was zeigt, wie sehr Alltagsgeräusche im Gastgewerbe zum Lärmschutzthema werden können. Zudem lehnen immer mehr Gemeinden private Silvesterböller ab, um Lärmbelästigung der Bevölkerung und Stress für Tiere zu verringern.",
+      "summary": "Ein österreichischer Wirt muss laut einem kuriosen Streit künftig sein Schnitzel leiser klopfen, was zeigt, dass auch alltägliche Geräusche aus der Gastronomie im Nachbarschaftsverhältnis lärmschutzrechtlich relevant werden können. Der Titel zum digitalen Tachografen der ASFINAG betrifft hingegen kein Lärmschutzthema und bleibt unberücksichtigt.",
       "items": [
+        {
+          "title": "Digitaler Tachograf - ASFINAG",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qdXB4V1RtSG95RG1GMHFSVjRxQXFISXg5V2h2YTl1UTBQa05taEgtUUYyTTFSUWtwMUZRX3pOQU9mTk1NQUVyUDR2U0xKaWVwWHIxRGhvYW5hbF9oNlJlNUhTWUxaVmtYMDN1SUd1VEEzb1E?oc=5",
+          "source": "ASFINAG",
+          "date": "23. Dec 2026"
+        },
         {
           "title": "Kurioser Streit: Österreichischer Wirt muss Schnitzel künftig leiser klopfen - 5 Minuten",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWWp1UUR6OWJPMDdrYzNSWXpoTmhlQUZBRDhlR1VaZ0ZBWjk3ZkdHUTIweG93V2I4eWVLSkJ2NXRpUktjaTdGTjI1Skp4cGU2MDItT3lZa1lKQTl1TmlIa0J0cG1FaXo1YmVma0NqQUxicXpRRUFKSjQ5eVl4YS1QcTMwM2NJQjBiRko4azRrTlFQcEt2eV90b0kzODF6bGdFbmhXNWVMN214NkFLMklwenE1OEVIV0QzMWVKUl9kOFJVdw?oc=5",
           "source": "5 Minuten",
           "date": "22. Dec 2026"
-        },
-        {
-          "title": "Böller zu Silvester: Warum immer mehr Gemeinden Nein sagen - KOMMUNAL",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUUVKUTVpSU5MQ19EOVV6TFRiRGI5d1ViZXJWM2lxbW0tZFNhNVpVaUFHb2hxaGpnV3JHWkpaRENlcHRzNWg2aTU4Q1BwVW9nU2x4MzVlRVQzMGRTX3piMWk1UnNuU0lpTFl0YmxyYmxJTm5PQTExbE1ScmRwMm9rWHJlRVo?oc=5",
-          "source": "KOMMUNAL",
-          "date": "17. Dec 2026"
         }
       ]
     },
@@ -39,15 +39,8 @@
       "label": "Europa",
       "icon": "🇪🇺",
       "color": "#003399",
-      "summary": "No relevant news found.",
-      "items": [
-        {
-          "title": "Who Invented the Double Bass? - Britannica",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OQThjSG13LXpzSHlqcVJxS083U0xMU29XcTdST1V1R2lDcy1YaHF0dzVyVW55QUc3d0ZkWXU1ck40X2ZCdlBhMGRaT3NpYWoySl9hXzlNdHR5TzJKMm0yS1NZT09IUnB4SndnYVZn?oc=5",
-          "source": "Britannica",
-          "date": "19. Dec 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen gefunden.",
+      "items": []
     },
     "science": {
       "label": "Wissenschaft",
