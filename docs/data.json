@@ -1,5 +1,5 @@
 {
-  "generated": "25. December 2026, 10:58 UTC",
+  "generated": "26. December 2026, 10:30 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
@@ -12,27 +12,14 @@
       "label": "Österreich",
       "icon": "🇦🇹",
       "color": "#c8102e",
-      "summary": "Ein österreichischer Wirt muss laut einem kuriosen Streit künftig sein Schnitzel leiser klopfen, was zeigt, dass auch Küchengeräusche im Nachbarschaftsumfeld als Lärmproblem gelten können. Die Meldung zu Autobahnbaustellen in Niederösterreich 2027 enthält dagegen keinen erkennbaren Lärmschutzbezug und ist daher nicht relevant.",
-      "items": [
-        {
-          "title": "Baustellen auf Autobahnen und Schnellstraßen in Niederösterreich 2027 - ÖAMTC",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVpGS2dHektRVVlud3RiQktCZVpuUDJtenNic05XR0lhdFBmMm9iaUk4WEtCRlN3Ykh3LVJ5SmJvRHhEdndEZmR2Q0xUOHExQzh0WVFOLXRJd08xc0VLalcyb0ItMFhRZ245OE9tMkV2Qmdfb2xHS1U3QzF3M1N0Uk9IZHZFQ2pTU3prdXpkanZsbHNtWkIzcm1ENlVZVjJqR0p5UjhqSU9VenpPRVoySjQyRUxVQzRua3ZSRDhpOU9RMFU?oc=5",
-          "source": "ÖAMTC",
-          "date": "23. Dec 2026"
-        },
-        {
-          "title": "Kurioser Streit: Österreichischer Wirt muss Schnitzel künftig leiser klopfen - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWWp1UUR6OWJPMDdrYzNSWXpoTmhlQUZBRDhlR1VaZ0ZBWjk3ZkdHUTIweG93V2I4eWVLSkJ2NXRpUktjaTdGTjI1Skp4cGU2MDItT3lZa1lKQTl1TmlIa0J0cG1FaXo1YmVma0NqQUxicXpRRUFKSjQ5eVl4YS1QcTMwM2NJQjBiRko4azRrTlFQcEt2eV90b0kzODF6bGdFbmhXNWVMN214NkFLMklwenE1OEVIV0QzMWVKUl9kOFJVdw?oc=5",
-          "source": "5 Minuten",
-          "date": "22. Dec 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen gefunden.",
+      "items": []
     },
     "dach": {
       "label": "DACH",
       "icon": "🏔️",
       "color": "#5a5a5a",
-      "summary": "Die Deutsche Gesellschaft für Akustik (DEGA) hat eine aktualisierte Übersicht ihrer abgeschlossenen und laufenden Projekte veröffentlicht, die Einblicke in ihre aktuellen Aktivitäten rund um Akustik und Lärmthemen in Deutschland gibt. Weitere Meldungen aus Deutschland oder der Schweiz liegen in diesem Zusammenhang nicht vor, und konkrete Inhalte der Projekte sind aus dem Titel nicht ersichtlich.",
+      "summary": "Die Deutsche Gesellschaft für Akustik (DEGA) hat eine Übersicht ihrer abgeschlossenen und laufenden Projekte veröffentlicht. Konkrete Inhalte nennt der Titel nicht, und Meldungen aus der Schweiz oder weiteren Ländern der DACH-Region liegen derzeit nicht vor.",
       "items": [
         {
           "title": "Liste der abgeschlossenen/laufenden Projekte - Deutsche Gesellschaft für Akustik e.V.: DEGA",
@@ -46,15 +33,8 @@
       "label": "Europa",
       "icon": "🇪🇺",
       "color": "#003399",
-      "summary": "Paris Charles de Gaulle Airport is moving to phase out the noisiest aircraft by 2033, marking a significant step in European aviation noise control. The measure signals a tougher operational approach to reducing aircraft noise exposure for communities around one of Europe's busiest hubs.",
-      "items": [
-        {
-          "title": "Aviation’s Noise Revolution: Paris Charles de Gaulle Moves to Phase Out the Noisiest Aircraft by 2033 - FL360aero",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQREdLdmloMW1Rd1J5WWdQWi1DMjdWd0NTOHBxYXFFblZPS0Y4dXRHMUJNLWNybWhvcEF6ZGFpNFJ5R3VOQzNwczI0SnIwdlpDdDFhRDlJY2VRNDRXQUcxVG84QVdaQm5UTFdlMHF2ZEY5NFp5ZHlLbzh2V2gzeDhZc2VJVEhvYmNHakNYenpUWHdzNENDMTdKZmxDeldfbmN3VjVhdC1TME83OWNJRENCQlE2MGJQX1JZaDlndWZHbFp2YktCZ3ZwLWNjTXI2MVE?oc=5",
-          "source": "FL360aero",
-          "date": "24. Dec 2026"
-        }
-      ]
+      "summary": "Keine aktuellen Meldungen gefunden.",
+      "items": []
     },
     "science": {
       "label": "Wissenschaft",
@@ -67,7 +47,7 @@
       "label": "Bauakustik",
       "icon": "🏗️",
       "color": "#7b4f12",
-      "summary": "Die Deutsche Gesellschaft für Akustik (DEGA) hat eine Übersicht ihrer abgeschlossenen und laufenden Projekte veröffentlicht. Konkrete Inhalte, etwa zu Schallschutz im Hochbau oder zu Gremienarbeit und Regelwerken, gehen aus dem Titel nicht hervor, daher empfiehlt sich ein Blick in die Liste auf der DEGA-Website, um mögliche Bezüge zur Bauakustik zu prüfen.",
+      "summary": "Die Deutsche Gesellschaft für Akustik (DEGA) stellt eine Übersicht ihrer abgeschlossenen und laufenden Projekte bereit. Der Titel nennt keine konkreten Inhalte zu Bauakustik oder Schallschutz im Hochbau, doch die Liste kann für die Orientierung über aktuelle Akustik-Aktivitäten im DACH-Raum nützlich sein.",
       "items": [
         {
           "title": "Liste der abgeschlossenen/laufenden Projekte - Deutsche Gesellschaft für Akustik e.V.: DEGA",
