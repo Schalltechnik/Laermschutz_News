@@ -1,5 +1,5 @@
 {
-  "generated": "26. December 2026, 10:30 UTC",
+  "generated": "27. December 2026, 10:39 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
@@ -12,15 +12,52 @@
       "label": "Österreich",
       "icon": "🇦🇹",
       "color": "#c8102e",
-      "summary": "Keine aktuellen Meldungen gefunden.",
-      "items": []
+      "summary": "Ein Streit um Lärm in Österreich zeigt, wie eng Gastronomie und Nachbarschaftsruhe zusammenhängen: Ein Wirt muss künftig sein Schnitzel leiser klopfen. Zudem beleuchten Berichte, wie E-Mobilität Städte leiser machen könnte, und welche regional unterschiedlichen Feuerwerksverbote, Ausnahmen und Strafen zu Silvester 2026 gelten.",
+      "items": [
+        {
+          "title": "Baustellen auf Autobahnen und Schnellstraßen in Niederösterreich 2027 - ÖAMTC",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVpGS2dHektRVVlud3RiQktCZVpuUDJtenNic05XR0lhdFBmMm9iaUk4WEtCRlN3Ykh3LVJ5SmJvRHhEdndEZmR2Q0xUOHExQzh0WVFOLXRJd08xc0VLalcyb0ItMFhRZ245OE9tMkV2Qmdfb2xHS1U3QzF3M1N0Uk9IZHZFQ2pTU3prdXpkanZsbHNtWkIzcm1ENlVZVjJqR0p5UjhqSU9VenpPRVoySjQyRUxVQzRua3ZSRDhpOU9RMFU?oc=5",
+          "source": "ÖAMTC",
+          "date": "23. Dec 2026"
+        },
+        {
+          "title": "Kurioser Streit: Österreichischer Wirt muss Schnitzel künftig leiser klopfen - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWWp1UUR6OWJPMDdrYzNSWXpoTmhlQUZBRDhlR1VaZ0ZBWjk3ZkdHUTIweG93V2I4eWVLSkJ2NXRpUktjaTdGTjI1Skp4cGU2MDItT3lZa1lKQTl1TmlIa0J0cG1FaXo1YmVma0NqQUxicXpRRUFKSjQ5eVl4YS1QcTMwM2NJQjBiRko4azRrTlFQcEt2eV90b0kzODF6bGdFbmhXNWVMN214NkFLMklwenE1OEVIV0QzMWVKUl9kOFJVdw?oc=5",
+          "source": "5 Minuten",
+          "date": "22. Dec 2026"
+        },
+        {
+          "title": "Leisere Städte durch E-Mobilität: Was der Wandel für Österreich - Dosya Haber",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQellNdWluWGFRUkd3eV9MTUdEUHVWVG9MLU0xekxzYU1zMlg0YlN6TmZhUERsS0dYSGdGV0dVV211OHFaaVVYbXlHVWZ4WFJfdE9CRUsycVl1ZnlQS3gxM19QbEVoUzB0SnQyaDd6eWZiaTgtNTUwSURfUUNRS0w1LWtMTXVWaW1GZWlmRFpTbzBYMGtFWGFXQnNKR2owazRRTkhqa3RrT1Q4ZF9fdWc?oc=5",
+          "source": "Dosya Haber",
+          "date": "26. Dec 2026"
+        },
+        {
+          "title": "Wo gilt das Feuerwerksverbot in Österreich zu Silvester 2026? Regeln, Ausnahmen und Strafen je Bundesland - wientoday.at",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ITnYzZFBVYlRsMWw1VGdhWW5XWUpfUWg2aDZZcWpUNElWTUdoQ055QXpnLXl5cDA4TVBvOXBvVGcySDc5YmYydVI1Q1NDam5OUElMcWs3akJlMlVrVGp6akVZUEpMRWdoYUFQb0F4dWUycWVwRkNF?oc=5",
+          "source": "wientoday.at",
+          "date": "26. Dec 2026"
+        }
+      ]
     },
     "dach": {
       "label": "DACH",
       "icon": "🏔️",
       "color": "#5a5a5a",
-      "summary": "Die Deutsche Gesellschaft für Akustik (DEGA) hat eine Übersicht ihrer abgeschlossenen und laufenden Projekte veröffentlicht. Konkrete Inhalte nennt der Titel nicht, und Meldungen aus der Schweiz oder weiteren Ländern der DACH-Region liegen derzeit nicht vor.",
+      "summary": "Der Deutschlandfunk fragt in einem Beitrag zu Laubbläsern, Baustellen, Verkehr und Handys, ob die Welt tatsächlich lauter wird oder ob unsere Lärmempfindlichkeit steigt, und in Deutschland befasst sich die Stadt Bonn derzeit mit ihrem Lärmaktionsplan zur Minderung der Lärmbelastung. Die Deutsche Gesellschaft für Akustik (DEGA) veröffentlicht zudem eine Liste abgeschlossener und laufender Projekte, während aus der Schweiz keine Meldungen vorliegen.",
       "items": [
+        {
+          "title": "Laubbläser, Baustellen, Verkehr, Handys: Die Welt wird immer lauter - oder werden wir nur sensibler? - Deutschlandfunk",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakFSVTlCZGt4M19iZEVKdC0wZFBQbXROUnVRMkUxWWNGWkV6V3NpU1FxN3lSVFZkWjZ2aEN6QzgxeGdWRnRTU2lUTTFzbmxST0hhQW9SbFN3eWE1ekFFRk1oSW9wLWIyUUpYRk43a2N5VDZCZGZabzNuMUc2YlpRbjd3cVc4T1pYWXJua2FkQ3RtN1dycGpwbzVGVXBFTUxQQUQ2eTdpSTB0M1JEVXc?oc=5",
+          "source": "Deutschlandfunk",
+          "date": "27. Dec 2026"
+        },
+        {
+          "title": "Lärmaktionsplan - bonn.de",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13NGpTZjZ4V3ZUQXY5YlBiQjhJSUFWXzZMZGYtLTdwSjVXMjJCWWpvdjVOTi14WVJjMUJycVJwTDRLSE5QQ2E5LTlrVnZ5MkN4N2dFeW5tb1JtdjhYLWhvSjcwS1pXSjFjWkFmeTBieXZETENx?oc=5",
+          "source": "bonn.de",
+          "date": "23. Dec 2026"
+        },
         {
           "title": "Liste der abgeschlossenen/laufenden Projekte - Deutsche Gesellschaft für Akustik e.V.: DEGA",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSGdQZzNvVC1QRmZWSVNyZWxYV3V2TW1QMzJPSzJVTmNId1Y0Y2lNMzR3bDFSd1pUN3hQLTdmM3NZRVlhLXBnWjJtVlpzUFkxTGFxSWNCaFdkLTFWYjlrVVdtTmJlNHB2TGVoM2wzTU1aLW9IWFNEYWVJNTkwNlJHbmt3?oc=5",
@@ -33,8 +70,15 @@
       "label": "Europa",
       "icon": "🇪🇺",
       "color": "#003399",
-      "summary": "Keine aktuellen Meldungen gefunden.",
-      "items": []
+      "summary": "Paris Charles de Gaulle Airport is moving to phase out the noisiest aircraft by 2033, a significant step in European aviation noise control. The measure signals a tightening of operating restrictions on louder aircraft types at one of Europe's busiest hubs, aimed at reducing noise exposure for surrounding communities.",
+      "items": [
+        {
+          "title": "Aviation’s Noise Revolution: Paris Charles de Gaulle Moves to Phase Out the Noisiest Aircraft by 2033 - FL360aero",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQREdLdmloMW1Rd1J5WWdQWi1DMjdWd0NTOHBxYXFFblZPS0Y4dXRHMUJNLWNybWhvcEF6ZGFpNFJ5R3VOQzNwczI0SnIwdlpDdDFhRDlJY2VRNDRXQUcxVG84QVdaQm5UTFdlMHF2ZEY5NFp5ZHlLbzh2V2gzeDhZc2VJVEhvYmNHakNYenpUWHdzNENDMTdKZmxDeldfbmN3VjVhdC1TME83OWNJRENCQlE2MGJQX1JZaDlndWZHbFp2YktCZ3ZwLWNjTXI2MVE?oc=5",
+          "source": "FL360aero",
+          "date": "24. Dec 2026"
+        }
+      ]
     },
     "science": {
       "label": "Wissenschaft",
@@ -47,7 +91,7 @@
       "label": "Bauakustik",
       "icon": "🏗️",
       "color": "#7b4f12",
-      "summary": "Die Deutsche Gesellschaft für Akustik (DEGA) stellt eine Übersicht ihrer abgeschlossenen und laufenden Projekte bereit. Der Titel nennt keine konkreten Inhalte zu Bauakustik oder Schallschutz im Hochbau, doch die Liste kann für die Orientierung über aktuelle Akustik-Aktivitäten im DACH-Raum nützlich sein.",
+      "summary": "Die Deutsche Gesellschaft für Akustik (DEGA) hat eine Übersicht ihrer abgeschlossenen und laufenden Projekte veröffentlicht. Der Titel nennt keine Details, doch die Liste dürfte für Fachleute in der Bauakustik und im Schallschutz als Orientierung zu aktuellen Aktivitäten und Entwicklungen der Gesellschaft nützlich sein.",
       "items": [
         {
           "title": "Liste der abgeschlossenen/laufenden Projekte - Deutsche Gesellschaft für Akustik e.V.: DEGA",
