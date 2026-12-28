@@ -1,5 +1,5 @@
 {
-  "generated": "27. December 2026, 10:39 UTC",
+  "generated": "28. December 2026, 12:15 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
@@ -12,7 +12,7 @@
       "label": "Österreich",
       "icon": "🇦🇹",
       "color": "#c8102e",
-      "summary": "Ein Streit um Lärm in Österreich zeigt, wie eng Gastronomie und Nachbarschaftsruhe zusammenhängen: Ein Wirt muss künftig sein Schnitzel leiser klopfen. Zudem beleuchten Berichte, wie E-Mobilität Städte leiser machen könnte, und welche regional unterschiedlichen Feuerwerksverbote, Ausnahmen und Strafen zu Silvester 2026 gelten.",
+      "summary": "Ein kurioser Streit zeigt, wie konkret Lärmschutz im Alltag wird: Ein österreichischer Wirt muss künftig sein Schnitzel leiser klopfen. Zugleich stehen die Lärmminderung durch E-Mobilität in österreichischen Städten und die je nach Bundesland unterschiedlichen Feuerwerksverbote samt Ausnahmen und Strafen zu Silvester 2026 im Fokus.",
       "items": [
         {
           "title": "Baustellen auf Autobahnen und Schnellstraßen in Niederösterreich 2027 - ÖAMTC",
@@ -44,7 +44,7 @@
       "label": "DACH",
       "icon": "🏔️",
       "color": "#5a5a5a",
-      "summary": "Der Deutschlandfunk fragt in einem Beitrag zu Laubbläsern, Baustellen, Verkehr und Handys, ob die Welt tatsächlich lauter wird oder ob unsere Lärmempfindlichkeit steigt, und in Deutschland befasst sich die Stadt Bonn derzeit mit ihrem Lärmaktionsplan zur Minderung der Lärmbelastung. Die Deutsche Gesellschaft für Akustik (DEGA) veröffentlicht zudem eine Liste abgeschlossener und laufender Projekte, während aus der Schweiz keine Meldungen vorliegen.",
+      "summary": "In Deutschland wird die Lärmbelastung durch Laubbläser, Baustellen, Verkehr und Handys breit diskutiert (Deutschlandfunk), während eine Change.org-Petition mehr Lärmschutz fordert und die Stadt Bonn mit ihrem Lärmaktionsplan konkrete kommunale Maßnahmen verfolgt. In der Schweiz wird lautes Feuerwerk künftig eingeschränkt, und die DEGA informiert über ihre abgeschlossenen und laufenden Projekte in der Akustik.",
       "items": [
         {
           "title": "Laubbläser, Baustellen, Verkehr, Handys: Die Welt wird immer lauter - oder werden wir nur sensibler? - Deutschlandfunk",
@@ -53,10 +53,22 @@
           "date": "27. Dec 2026"
         },
         {
+          "title": "Petition · Lärmschutz geht uns alle an - Deutschland - Change.org",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZkU1ZGNGZWJwRDN4aldnREVpNmJxamhib3ZzcjZOZ0x3Xy1vWnBvRFBTX1lGbFJsQ0VRUHBQMVJ5bUkycENCMmVDTmxCekNrdzE2MUhoSFJrYjJBenV0RkVMWmNSd1NTaXluR2k1Y3BvVkljQ3E0SXBTVDR2OHc3MEpIazdvYVc0X1B2VGlUNldsQS1jMFBqa2l0S0tOZ01VcUs5VkRJZHVJUVZSeGhxV0tPY3B0Wm9kal9OeGdoZllwYXlRdEQzSWlWelhBLUlLOUhrMVN0bWE?oc=5",
+          "source": "Change.org",
+          "date": "27. Dec 2026"
+        },
+        {
           "title": "Lärmaktionsplan - bonn.de",
           "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13NGpTZjZ4V3ZUQXY5YlBiQjhJSUFWXzZMZGYtLTdwSjVXMjJCWWpvdjVOTi14WVJjMUJycVJwTDRLSE5QQ2E5LTlrVnZ5MkN4N2dFeW5tb1JtdjhYLWhvSjcwS1pXSjFjWkFmeTBieXZETENx?oc=5",
           "source": "bonn.de",
           "date": "23. Dec 2026"
+        },
+        {
+          "title": "Schweiz schränkt lautes Feuerwerk künftig ein - imTicker",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TUkI5TGVzXzhaQl92MEh5c2lwU2I0dTBTYUVmT2Nhc0d6QVlBd2k2dUU5ek1HbGQweXNDSHlSZ1JrRXA0Q3Q4bEgtejV2MXdScFpnVmtvWnJHTEw0ajU2RWNDLWtrM1ZzNWUzVHdJR1lvVklBbTJr?oc=5",
+          "source": "imTicker",
+          "date": "27. Dec 2026"
         },
         {
           "title": "Liste der abgeschlossenen/laufenden Projekte - Deutsche Gesellschaft für Akustik e.V.: DEGA",
@@ -70,7 +82,7 @@
       "label": "Europa",
       "icon": "🇪🇺",
       "color": "#003399",
-      "summary": "Paris Charles de Gaulle Airport is moving to phase out the noisiest aircraft by 2033, a significant step in European aviation noise control. The measure signals a tightening of operating restrictions on louder aircraft types at one of Europe's busiest hubs, aimed at reducing noise exposure for surrounding communities.",
+      "summary": "Paris Charles de Gaulle Airport has announced plans to phase out the noisiest aircraft types by 2033, marking a significant step in European airport noise-reduction policy. The measure reflects a broader push to curb aviation noise exposure for nearby residents by gradually restricting the most disruptive aircraft.",
       "items": [
         {
           "title": "Aviation’s Noise Revolution: Paris Charles de Gaulle Moves to Phase Out the Noisiest Aircraft by 2033 - FL360aero",
@@ -91,7 +103,7 @@
       "label": "Bauakustik",
       "icon": "🏗️",
       "color": "#7b4f12",
-      "summary": "Die Deutsche Gesellschaft für Akustik (DEGA) hat eine Übersicht ihrer abgeschlossenen und laufenden Projekte veröffentlicht. Der Titel nennt keine Details, doch die Liste dürfte für Fachleute in der Bauakustik und im Schallschutz als Orientierung zu aktuellen Aktivitäten und Entwicklungen der Gesellschaft nützlich sein.",
+      "summary": "Die Deutsche Gesellschaft für Akustik (DEGA) hat eine Übersicht ihrer abgeschlossenen und laufenden Projekte veröffentlicht. Konkrete Inhalte oder Schwerpunkte, etwa zu Schallschutz im Hochbau, gehen aus dem Titel nicht hervor, weshalb die Liste auf Relevanz für Normung, Richtlinien und Forschungsaktivitäten geprüft werden sollte.",
       "items": [
         {
           "title": "Liste der abgeschlossenen/laufenden Projekte - Deutsche Gesellschaft für Akustik e.V.: DEGA",
