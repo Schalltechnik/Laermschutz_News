@@ -1,11 +1,11 @@
 {
-  "generated": "30. December 2026, 11:09 UTC",
+  "generated": "31. December 2026, 11:27 UTC",
   "categories": {
     "steiermark": {
       "label": "Steiermark",
       "icon": "🏞️",
       "color": "#1a5c38",
-      "summary": "Die Steirische Landesjägerschaft warnt vor den Folgen des Silvesterlärms für Wildtiere und ruft zu Rücksichtnahme auf. Zugleich ist der Böllerverkauf in der Steiermark angelaufen, und es wird wieder darüber diskutiert, ob ein Verbot der Knallkörper sinnvoll wäre, um Lärmbelastung für Tiere und Menschen zu verringern.",
+      "summary": "Die Steirische Landesjägerschaft warnt vor den Auswirkungen des Silvesterlärms auf Wildtiere und ruft zu Rücksicht auf diese in der Silvesternacht auf. Zugleich ist der Böllerverkauf angelaufen, wodurch die Diskussion über ein mögliches Verbot von Feuerwerkskörpern in der Steiermark neu entfacht wird.",
       "items": [
         {
           "title": "Schutz für Wildtiere: Steirische Landesjägerschaft warnt vor Lärm in der Silvesternacht - MeinBezirk.at",
@@ -25,19 +25,19 @@
       "label": "Österreich",
       "icon": "🇦🇹",
       "color": "#c8102e",
-      "summary": "Zu Silvester gelten in Österreich je nach Bundesland unterschiedliche Feuerwerksregeln mit Verboten, Ausnahmen und Strafen, über die unter anderem wien.ORF.at und wientoday.at informieren. Zudem wird thematisiert, wie E-Mobilität Städte in Österreich leiser machen kann, und Experten warnen vor einem Shop für Hunde-Gehörschutz zum Jahreswechsel.",
+      "summary": "Der Flughafen Innsbruck führt einen Aufschlag von bis zu 250 Euro pro Landung für laute Flugzeuge ein, und zugleich wird diskutiert, wie E-Mobilität die Städte in Österreich leiser machen könnte. Außerdem sind die Regeln, Ausnahmen und Strafen für Silvesterfeuerwerke je Bundesland ein Thema, da sie die Lärmbelastung durch Böller betreffen.",
       "items": [
-        {
-          "title": "Gehörschutz für Hunde zu Silvester: Warum Experten vor diesem Shop warnen - 5 Minuten",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGgyMjFKWUVuWHpxbUROZzFsTGtGdmdTekItVGlaZTVxcUo3eHhNWExRbTJMbFYtNEZZSmcxVnlOVE16UlVkeER1SHVrbEQtX3lKcGI0TFlrZ1NtbFVoTEVVZDZSNlB2VUwxVHo4U2dJcnJQZmFqeTVJeFNkdk5jNzdnazJuQVZBNU9zNHlLZ1h5Q0ZWYnhGakluQzJ3ZjVSQjA4OEQwcDg5YjV2UnJIWG9TM2RKVnVnSXlCWUdR?oc=5",
-          "source": "5 Minuten",
-          "date": "27. Dec 2026"
-        },
         {
           "title": "Leisere Städte durch E-Mobilität: Was der Wandel für Österreich - Dosya Haber",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQellNdWluWGFRUkd3eV9MTUdEUHVWVG9MLU0xekxzYU1zMlg0YlN6TmZhUERsS0dYSGdGV0dVV211OHFaaVVYbXlHVWZ4WFJfdE9CRUsycVl1ZnlQS3gxM19QbEVoUzB0SnQyaDd6eWZiaTgtNTUwSURfUUNRS0w1LWtMTXVWaW1GZWlmRFpTbzBYMGtFWGFXQnNKR2owazRRTkhqa3RrT1Q4ZF9fdWc?oc=5",
           "source": "Dosya Haber",
           "date": "26. Dec 2026"
+        },
+        {
+          "title": "Bis zu 250 Euro Aufschlag pro Landung: Flughafen Innsbruck bittet laute Flugzeuge zur Kasse - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOekJ5S0phdlQ5SXNTaVB4SWhrSllDeVk0LVptcHRiV2dzcTUxZUlfLV9waVl1VDE3WXZlY2E1b3NnS1EtbGtLYTRubThmYmRHbkVVN09IMUJNV2NCdFN0eHNrb2R1QTZGZG1GejYwNEFLbGtBR0JDYlBUMVRfeEdJdEJuTElDREVxM1pvNU4wREdMUExmZDVKcnptQ2M4ZkFfaVpjcjQtNkN0ck1qZDFuZXVfT1RRTVlTY0xjS2tYajFMdUtUN1RmcWRKQlAxS283eFo4?oc=5",
+          "source": "5 Minuten",
+          "date": "31. Dec 2026"
         },
         {
           "title": "Regeln für Feuerwerke zu Silvester - wien.ORF.at",
@@ -50,6 +50,12 @@
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ITnYzZFBVYlRsMWw1VGdhWW5XWUpfUWg2aDZZcWpUNElWTUdoQ055QXpnLXl5cDA4TVBvOXBvVGcySDc5YmYydVI1Q1NDam5OUElMcWs3akJlMlVrVGp6akVZUEpMRWdoYUFQb0F4dWUycWVwRkNF?oc=5",
           "source": "wientoday.at",
           "date": "26. Dec 2026"
+        },
+        {
+          "title": "Gehörschutz für Hunde zu Silvester: Warum Experten vor diesem Shop warnen - 5 Minuten",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcGgyMjFKWUVuWHpxbUROZzFsTGtGdmdTekItVGlaZTVxcUo3eHhNWExRbTJMbFYtNEZZSmcxVnlOVE16UlVkeER1SHVrbEQtX3lKcGI0TFlrZ1NtbFVoTEVVZDZSNlB2VUwxVHo4U2dJcnJQZmFqeTVJeFNkdk5jNzdnazJuQVZBNU9zNHlLZ1h5Q0ZWYnhGakluQzJ3ZjVSQjA4OEQwcDg5YjV2UnJIWG9TM2RKVnVnSXlCWUdR?oc=5",
+          "source": "5 Minuten",
+          "date": "27. Dec 2026"
         }
       ]
     },
@@ -57,12 +63,18 @@
       "label": "DACH",
       "icon": "🏔️",
       "color": "#5a5a5a",
-      "summary": "Die Schweiz schränkt laut Berichten lautes Feuerwerk künftig ein, nachdem die Feuerwerksinitiative angenommen wurde; die Umsetzung dürfte jedoch bis zu zwei Jahre dauern, und für Silvester werden bereits ruhige Orte für einen lärmarmen Jahreswechsel empfohlen. In Deutschland wirbt eine Petition auf Change.org für mehr Lärmschutz, während Meldungen der DEGA in den vorliegenden Titeln nicht enthalten sind.",
+      "summary": "Die Schweiz schränkt lautes Feuerwerk künftig ein: Nach der Annahme der Feuerwerksinitiative soll die Umsetzung bis zu zwei Jahre dauern, und für einen ruhigen Jahreswechsel werden bereits lärmarme Orte empfohlen. Aus Deutschland widmet sich der Deutschlandfunk der Frage, ob Laubbläser, Baustellen, Verkehr und Handys die Welt tatsächlich lauter machen oder ob wir nur sensibler für Lärm werden; Meldungen der DEGA liegen nicht vor.",
       "items": [
         {
-          "title": "Petition · Lärmschutz geht uns alle an - Deutschland - Change.org",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZkU1ZGNGZWJwRDN4aldnREVpNmJxamhib3ZzcjZOZ0x3Xy1vWnBvRFBTX1lGbFJsQ0VRUHBQMVJ5bUkycENCMmVDTmxCekNrdzE2MUhoSFJrYjJBenV0RkVMWmNSd1NTaXluR2k1Y3BvVkljQ3E0SXBTVDR2OHc3MEpIazdvYVc0X1B2VGlUNldsQS1jMFBqa2l0S0tOZ01VcUs5VkRJZHVJUVZSeGhxV0tPY3B0Wm9kal9OeGdoZllwYXlRdEQzSWlWelhBLUlLOUhrMVN0bWE?oc=5",
-          "source": "Change.org",
+          "title": "Zum Todestag von Benedikt XVI.: „Das Böse macht mehr Lärm als das Gute“ - Vatican News",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTHB5d2pjN2h1LS1NRU9yY1dYdmo4Rkkyd3dHYWN6cHh4cDhHS3FBaUN3TmV1ZEEtNmZiLTgyLXU1dWVWOV9XSEZKS2tYWHBNS3V2RVVrNkxzWGduSXFqX0s1TGpKaWgwaTRJXzBVbnJUbUUyUVNITEl1OER1QW10OFJZQk9BbXBhME9MTGNMeDBma1ZfOUZ5R2k4MXQ1Z3VUWHVrVVh2c3ZMSEhOclBfWGFScFdmWEE1eEE?oc=5",
+          "source": "Vatican News",
+          "date": "31. Dec 2026"
+        },
+        {
+          "title": "Laubbläser, Baustellen, Verkehr, Handys: Die Welt wird immer lauter - oder werden wir nur sensibler? - Deutschlandfunk",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakFSVTlCZGt4M19iZEVKdC0wZFBQbXROUnVRMkUxWWNGWkV6V3NpU1FxN3lSVFZkWjZ2aEN6QzgxeGdWRnRTU2lUTTFzbmxST0hhQW9SbFN3eWE1ekFFRk1oSW9wLWIyUUpYRk43a2N5VDZCZGZabzNuMUc2YlpRbjd3cVc4T1pYWXJua2FkQ3RtN1dycGpwbzVGVXBFTUxQQUQ2eTdpSTB0M1JEVXc?oc=5",
+          "source": "Deutschlandfunk",
           "date": "27. Dec 2026"
         },
         {
